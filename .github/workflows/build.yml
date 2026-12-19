@@ -5,6 +5,9 @@ on:
     tags: ["v*"]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   linux:
     runs-on: ubuntu-22.04
@@ -41,8 +44,8 @@ jobs:
     strategy:
       matrix:
         include:
-          - { os: macos-14, target: aarch64-apple-darwin }   # Apple Silicon
-          - { os: macos-15-intel, target: x86_64-apple-darwin }  # Intel
+          - { os: macos-15, target: aarch64-apple-darwin }        # Apple Silicon (macos-14 retired 2026-11-02)
+          - { os: macos-15-intel, target: x86_64-apple-darwin }   # Intel
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -100,12 +103,45 @@ jobs:
       - name: Build CLI (msvc target)
         working-directory: engine
         run: cargo build --release --target x86_64-pc-windows-msvc -p cat-cli
+      - name: Build app
+        working-directory: app/src-tauri
+        run: cargo build --release
+      - name: Build NSIS installer
+        shell: pwsh
+        run: |
+          if (-not (Get-Command makensis -ErrorAction SilentlyContinue)) {
+            choco install nsis -y --no-progress
+          }
+          makensis installer\installer.nsi
       - name: Collect
         run: |
           mkdir dist\windows-x86_64
           copy engine\target\x86_64-pc-windows-msvc\release\cattool.exe dist\windows-x86_64\
           copy docs\manual.html dist\windows-x86_64\
+          copy dist\GrumpyCAT-*-setup.exe dist\windows-x86_64\
       - uses: actions/upload-artifact@v4
         with:
-          name: grumpy-cat-windows-cli-x86_64
+          name: grumpy-cat-windows-x86_64
           path: dist/windows-x86_64/
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [linux, macos, windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Package linux binaries
+        run: |
+          cd artifacts/grumpy-cat-linux-x86_64
+          tar czf ../GrumpyCAT-linux-x86_64.tar.gz *
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            artifacts/grumpy-cat-windows-x86_64/GrumpyCAT-*-setup.exe
+            artifacts/grumpy-cat-macos-aarch64-apple-darwin/*.dmg
+            artifacts/grumpy-cat-macos-x86_64-apple-darwin/*.dmg
+            artifacts/GrumpyCAT-linux-x86_64.tar.gz
+          fail_on_unmatched_files: false
