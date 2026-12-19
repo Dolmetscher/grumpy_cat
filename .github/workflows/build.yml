@@ -1,0 +1,111 @@
+name: build
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential pkg-config \
+            libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
+            librsvg2-dev libudev-dev libxdo-dev
+      - name: Engine tests
+        working-directory: engine
+        run: cargo test --release
+      - name: Build engine
+        working-directory: engine
+        run: cargo build --release
+      - name: Build app
+        working-directory: app/src-tauri
+        run: cargo build --release
+      - name: Collect
+        run: |
+          mkdir -p dist/linux-x86_64
+          cp engine/target/release/cattool dist/linux-x86_64/
+          cp app/src-tauri/target/release/cat-app dist/linux-x86_64/
+          cp docs/manual.html dist/linux-x86_64/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grumpy-cat-linux-x86_64
+          path: dist/linux-x86_64/
+
+  macos:
+    strategy:
+      matrix:
+        include:
+          - { os: macos-14, target: aarch64-apple-darwin }   # Apple Silicon
+          - { os: macos-15-intel, target: x86_64-apple-darwin }  # Intel
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - name: Engine tests
+        working-directory: engine
+        run: cargo test --release
+      - name: Build engine
+        working-directory: engine
+        run: cargo build --release
+      - name: Build app
+        working-directory: app/src-tauri
+        run: cargo build --release
+      - name: Make app bundle and DMG
+        run: |
+          APP="Grumpy CAT.app"
+          mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
+          cp app/src-tauri/target/release/cat-app "$APP/Contents/MacOS/cat-app"
+          cat > "$APP/Contents/Info.plist" <<'PLIST'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <plist version="1.0">
+          <dict>
+            <key>CFBundleName</key><string>Grumpy CAT</string>
+            <key>CFBundleIdentifier</key><string>app.grumpycat.desktop</string>
+            <key>CFBundleExecutable</key><string>cat-app</string>
+            <key>CFBundlePackageType</key><string>APPL</string>
+            <key>CFBundleShortVersionString</key><string>0.1.0</string>
+            <key>NSHighResolutionCapable</key><true/>
+          </dict>
+          </plist>
+          PLIST
+          hdiutil create -volname "Grumpy CAT" -srcfolder "$APP" -ov -format UDZO "GrumpyCAT-macos-${{ matrix.target }}.dmg"
+          mkdir -p dist/macos
+          cp -R "$APP" dist/macos/
+          cp "GrumpyCAT-macos-${{ matrix.target }}.dmg" dist/macos/
+          cp engine/target/release/cattool dist/macos/
+          cp docs/manual.html dist/macos/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grumpy-cat-macos-${{ matrix.target }}
+          path: dist/macos/
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+      - name: Engine tests
+        working-directory: engine
+        run: cargo test --release
+      - name: Build CLI (msvc target)
+        working-directory: engine
+        run: cargo build --release --target x86_64-pc-windows-msvc -p cat-cli
+      - name: Collect
+        run: |
+          mkdir dist\windows-x86_64
+          copy engine\target\x86_64-pc-windows-msvc\release\cattool.exe dist\windows-x86_64\
+          copy docs\manual.html dist\windows-x86_64\
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grumpy-cat-windows-cli-x86_64
+          path: dist/windows-x86_64/

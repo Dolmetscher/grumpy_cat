@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Grumpy CAT 0.1 — Руководство по эксплуатации</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; line-height: 1.6; color: #24292f; max-width: 900px; margin: 0 auto; padding: 24px 32px 80px; background: #fdfdfd; }
+  h1 { font-size: 30px; border-bottom: 3px solid #4f8cff; padding-bottom: 10px; }
+  h2 { font-size: 21px; margin-top: 40px; color: #1a3d7c; border-bottom: 1px solid #d0d7de; padding-bottom: 4px; }
+  h3 { font-size: 16px; color: #333; }
+  code, .path { background: #eef1f5; padding: 1px 6px; border-radius: 4px; font-family: Consolas, monospace; font-size: 13px; }
+  pre { background: #1e1f22; color: #e6e6e6; padding: 14px 18px; border-radius: 8px; overflow-x: auto; font-family: Consolas, monospace; font-size: 13px; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 12px; text-align: left; font-size: 14px; }
+  th { background: #f0f4fa; }
+  figure { margin: 26px 0; text-align: center; }
+  figcaption { font-size: 13px; color: #666; margin-top: 8px; }
+  .note { background: #f0f7ff; border-left: 4px solid #4f8cff; padding: 10px 16px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+  .warn { background: #fff7f0; border-left: 4px solid #e6a24f; padding: 10px 16px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+  .toc { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 8px; padding: 14px 28px; }
+  .toc a { color: #1a3d7c; text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  kbd { background:#eef1f5; border:1px solid #c3c8cd; border-bottom-width:2px; border-radius:4px; padding:0 5px; font-size:12px; }
+</style>
+</head>
+<body>
+
+<h1>CAT&nbsp;Rust 0.1 — Руководство по эксплуатации</h1>
+
+<p>Быстрая и лёгкая кроссплатформенная система автоматизированного перевода (CAT) с ядром на языке Rust.
+Память переводов на SQLite, нечёткий поиск по словарному индексу, совместимость с Trados
+(<b>.sdltm</b> — импорт, <b>.sdlxliff</b> — чтение и запись, <b>TMX</b> — импорт и экспорт).</p>
+
+<div class="toc">
+<b>Содержание</b>
+<ol>
+  <li><a href="#about">Общие сведения</a></li>
+  <li><a href="#req">Системные требования</a></li>
+  <li><a href="#install">Установка и удаление</a></li>
+  <li><a href="#ui">Интерфейс программы</a></li>
+  <li><a href="#tm">Работа с памятью переводов</a></li>
+  <li><a href="#doc">Работа с документами</a></li>
+  <li><a href="#conc">Конкорданс</a></li>
+  <li><a href="#qa">QA-проверки</a></li>
+  <li><a href="#terms">Терминология (TBX)</a></li>
+  <li><a href="#mt">Машинный перевод (MT)</a></li>
+  <li><a href="#cli">Консольная утилита cattool</a></li>
+  <li><a href="#arch">Архитектура и форматы данных</a></li>
+  <li><a href="#trouble">Устранение неполадок</a></li>
+  <li><a href="#limits">Ограничения текущей версии</a></li>
+</ol>
+</div>
+
+<h2 id="about">1. Общие сведения</h2>
+<p><b>CAT&nbsp;Rust</b> — рабочее место переводчика: память переводов (ТМ), поиск совпадений, конкорданс и двуязычный редактор сегментов.
+Программа состоит из двух приложений:</p>
+<table>
+<tr><th>Компонент</th><th>Файл</th><th>Назначение</th></tr>
+<tr><td>Графическое приложение</td><td><code>cat-app.exe</code></td><td>Основная среда: сетка сегментов, панель совпадений ТМ, конкорданс, импорт/сохранение</td></tr>
+<tr><td>Консольная утилита</td><td><code>cattool.exe</code></td><td>Пакетная обработка: импорт, экспорт TMX, поиск — для сценариев и автоматизации</td></tr>
+</table>
+
+<figure>
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" style="max-width:100%; height:auto; background:#1e1f22; border-radius:10px;">
+  <!-- window mockup -->
+  <rect x="0" y="0" width="760" height="380" fill="#1e1f22" rx="10"/>
+  <rect x="0" y="0" width="760" height="26" fill="#26282c"/>
+  <circle cx="18" cy="13" r="5" fill="#e66a6a"/><circle cx="34" cy="13" r="5" fill="#e6c14f"/><circle cx="50" cy="13" r="5" fill="#7bd37b"/>
+  <text x="380" y="18" fill="#9aa0a6" font-size="11" text-anchor="middle" font-family="Segoe UI">Grumpy CAT — Translation Memory</text>
+  <!-- toolbar -->
+  <rect x="8" y="32" width="744" height="46" rx="6" fill="#26282c"/>
+  <text x="20" y="50" fill="#9aa0a6" font-size="10">ТМ:</text>
+  <rect x="44" y="42" width="300" height="16" rx="3" fill="#1e1f22" stroke="#3a3d42"/>
+  <text x="52" y="53" fill="#9aa0a6" font-size="9">D:\cat-rust\data\en-ru.catdb</text>
+  <rect x="350" y="40" width="70" height="18" rx="4" fill="#4f8cff"/>
+  <text x="385" y="52" fill="#fff" font-size="9" text-anchor="middle">Открыть ТМ</text>
+  <rect x="426" y="40" width="90" height="18" rx="4" fill="#4f8cff"/>
+  <text x="471" y="52" fill="#fff" font-size="9" text-anchor="middle">Импорт .sdltm</text>
+  <rect x="20" y="62" width="270" height="12" rx="3" fill="#1e1f22" stroke="#3a3d42"/>
+  <text x="26" y="71" fill="#9aa0a6" font-size="8">документ .sdlxliff</text>
+  <rect x="296" y="60" width="60" height="16" rx="4" fill="#4f8cff"/>
+  <text x="326" y="71" fill="#fff" font-size="9" text-anchor="middle">Открыть</text>
+  <rect x="360" y="60" width="72" height="16" rx="4" fill="#7bd37b"/>
+  <text x="396" y="71" fill="#0d1a0d" font-size="9" text-anchor="middle">Сохранить</text>
+  <!-- grid header -->
+  <rect x="8" y="84" width="470" height="20" fill="#26282c"/>
+  <text x="20" y="97" fill="#9aa0a6" font-size="9">#</text>
+  <text x="50" y="97" fill="#9aa0a6" font-size="9">en-US → ru-RU</text>
+  <text x="330" y="97" fill="#9aa0a6" font-size="9">СТАТУС</text>
+  <!-- grid rows -->
+  <g font-family="Segoe UI" font-size="9">
+    <rect x="8" y="104" width="470" height="34" fill="#1e1f22"/><text x="22" y="125" fill="#e6e6e6">1</text><text x="50" y="125" fill="#e6e6e6">INVOICE#BOMIG2024/57</text><text x="330" y="125" fill="#7bd37b">Translated</text>
+    <rect x="8" y="138" width="470" height="34" fill="#26282c"/><text x="22" y="159" fill="#e6e6e6">2</text><text x="50" y="159" fill="#e6e6e6">Address: NOVI SAD, ZADRUZNA 31</text><text x="330" y="159" fill="#e6c14f">Draft</text>
+    <rect x="8" y="172" width="470" height="34" fill="#1e1f22"/><text x="22" y="193" fill="#e6e6e6">3</text><text x="50" y="193" fill="#e6e6e6">Tel: +381640405439</text><text x="330" y="193" fill="#7bd37b">Translated</text>
+    <rect x="8" y="206" width="470" height="34" fill="#26282c"/><text x="22" y="227" fill="#e6e6e6">4</text><text x="50" y="227" fill="#e6e6e6">DATE: 03.10.2024</text><text x="330" y="227" fill="#7bd37b">Translated</text>
+    <rect x="8" y="240" width="470" height="34" fill="#1e1f22"/><text x="22" y="261" fill="#e6e6e6">5</text><text x="50" y="261" fill="#e6e6e6">Country: Russia</text><text x="330" y="261" fill="#9aa0a6">—</text>
+  </g>
+  <rect x="8" y="278" width="470" height="10" rx="4" fill="#3a3d42"/><rect x="8" y="278" width="150" height="10" rx="4" fill="#4f8cff"/>
+  <!-- match panel -->
+  <rect x="486" y="84" width="266" height="288" rx="6" fill="#26282c"/>
+  <text x="498" y="102" fill="#9aa0a6" font-size="10">Совпадения ТМ</text>
+  <rect x="494" y="108" width="246" height="26" rx="4" fill="#1e1f22" stroke="#3a3d42"/>
+  <text x="502" y="124" fill="#9aa0a6" font-size="8">Address: NOVI SAD, ZADRUZNA 31</text>
+  <rect x="494" y="140" width="246" height="52" rx="4" fill="#1e1f22" stroke="#4f8cff"/>
+  <text x="502" y="156" fill="#4f8cff" font-size="10" font-weight="bold">83.9%</text>
+  <text x="560" y="156" fill="#6a6f75" font-size="8">numbers</text>
+  <text x="502" y="170" fill="#9aa0a6" font-size="8">Address: NOVI SAD, ZADRUZNA 30</text>
+  <text x="502" y="184" fill="#e6e6e6" font-size="8">Адрес: НОВЫЙ САД, ЗАДРУЖНА, 30</text>
+  <rect x="494" y="198" width="246" height="42" rx="4" fill="#1e1f22" stroke="#3a3d42"/>
+  <text x="502" y="214" fill="#4f8cff" font-size="10" font-weight="bold">53.7%</text>
+  <text x="502" y="228" fill="#9aa0a6" font-size="8">NOVI SAD</text>
+  <text x="502" y="234" fill="#e6e6e6" font-size="8">НОВЫЙ САД</text>
+  <text x="498" y="258" fill="#9aa0a6" font-size="10">Конкорданс</text>
+  <rect x="494" y="264" width="180" height="18" rx="4" fill="#1e1f22" stroke="#3a3d42"/>
+  <text x="502" y="276" fill="#6a6f75" font-size="8">слово или фраза…</text>
+  <rect x="678" y="264" width="62" height="18" rx="4" fill="#4f8cff"/>
+  <text x="709" y="276" fill="#fff" font-size="9" text-anchor="middle">Найти</text>
+  <rect x="494" y="288" width="246" height="34" rx="4" fill="#1e1f22" stroke="#3a3d42"/>
+  <text x="502" y="302" fill="#e6e6e6" font-size="8">Address: Leningradski region…</text>
+  <text x="502" y="314" fill="#9aa0a6" font-size="8">Адрес: Ленинградская область…</text>
+</svg>
+<figcaption>Рис. 1. Главное окно Grumpy CAT: сетка сегментов (слева) и панель совпадений ТМ с конкордансом (справа)</figcaption>
+</figure>
+
+<h2 id="req">2. Системные требования</h2>
+<table>
+<tr><th>Параметр</th><th>Требование</th></tr>
+<tr><td>ОС</td><td>Windows 10/11 (x64) с WebView2 Runtime (предустановлен в Windows 11 и в большинстве Windows 10); <b>Linux</b> Ubuntu 22.04/24.04, Debian 12+ (WebKitGTK из пакета .deb); <b>macOS</b> 10.15+ (Apple Silicon и Intel)</td></tr>
+<tr><td>Права</td><td>Обычный пользователь: Windows — per-user установщик (раздел 3); Linux — .deb ставится через sudo, программа работает в пользователе; macOS — приложение перетаскивается в Applications</td></tr>
+<tr><td>ОЗУ</td><td>от 200 МБ свободных для работы ТМ на несколько миллионов сегментов (против гигабайт у Trados 2019)</td></tr>
+<tr><td>Диск</td><td>~250 МБ для программы + место под базы ТМ</td></tr>
+</table>
+
+<h2 id="install">3. Установка и удаление</h2>
+<p>На последней странице установки есть флажок <b>«Запустить Grumpy CAT после установки»</b> — при желании оставьте его включённым и нажмите «Готово».</p>
+<h3>3.1. Установка</h3>
+<ol>
+<li>Запустите <code>CATRust-0.1.0-setup.exe</code>.</li>
+<li>По умолчанию программа ставится в <span class="path">%LOCALAPPDATA%\Grumpy CAT</span> (права администратора не нужны). При желании укажите другой каталог.</li>
+<li>После установки в меню «Пуск» появится папка <b>Grumpy CAT</b> с ярлыками: сама программа, это руководство и деинсталлятор, а также ярлык на рабочем столе.</li>
+</ol>
+<p>Тихая установка (для автоматизации):</p>
+<pre>CATRust-0.1.0-setup.exe /S /D=D:\Apps\CATRust</pre>
+
+<h3>3.2. Удаление</h3>
+<ul>
+<li>Через <b>Параметры → Приложения → Установленные приложения → Grumpy CAT → Удалить</b>; либо</li>
+<li>ярлык <b>«Удалить Grumpy CAT»</b> в меню «Пуск»; либо</li>
+<li>тихо: <code>"%LOCALAPPDATA%\Grumpy CAT\uninstall.exe" /S</code></li>
+</ul>
+<div class="note">Деинсталлятор удаляет только файлы программы и ярлыки. Ваши базы памяти переводов
+(<code>.catdb</code>), созданные в процессе работы, не затрагиваются — при необходимости удалите их вручную.</div>
+
+<h2 id="ui">4. Интерфейс программы</h2>
+<p>Окно делится на две зоны (рис. 1):</p>
+<ul>
+<li><b>Слева — сетка сегментов</b> документа: виртуализированный список, поэтому файлы с десятками тысяч сегментов прокручиваются без задержек. Колонки: номер, источник, перевод, статус (<span style="color:#2e7d32">Translated</span> / <span style="color:#b28704">Draft</span>).</li>
+<li><b>Справа — панель ТМ</b>: совпадения для выбранного сегмента и конкорданс по всей памяти.</li>
+</ul>
+<p>Основной рабочий цикл переводчика:</p>
+<figure>
+<svg viewBox="0 0 740 120" xmlns="http://www.w3.org/2000/svg" style="max-width:100%">
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a3d7c"/></marker></defs>
+  <g font-family="Segoe UI" font-size="12" text-anchor="middle">
+    <rect x="10" y="35" width="120" height="50" rx="8" fill="#e8f0fe" stroke="#4f8cff"/>
+    <text x="70" y="56" fill="#1a3d7c">Открыть документ</text><text x="70" y="72" fill="#4f6fa5" font-size="10">.sdlxliff</text>
+    <rect x="160" y="35" width="120" height="50" rx="8" fill="#e8f0fe" stroke="#4f8cff"/>
+    <text x="220" y="56" fill="#1a3d7c">Подключить ТМ</text><text x="220" y="72" fill="#4f6fa5" font-size="10">импорт .sdltm / TMX</text>
+    <rect x="310" y="35" width="120" height="50" rx="8" fill="#e8f0fe" stroke="#4f8cff"/>
+    <text x="370" y="56" fill="#1a3d7c">Перевод</text><text x="370" y="72" fill="#4f6fa5" font-size="10">вставка совпадений</text>
+    <rect x="460" y="35" width="120" height="50" rx="8" fill="#e8f0fe" stroke="#4f8cff"/>
+    <text x="520" y="56" fill="#1a3d7c">Конкорданс</text><text x="520" y="72" fill="#4f6fa5" font-size="10">поиск по ТМ</text>
+    <rect x="610" y="35" width="120" height="50" rx="8" fill="#e0f0e4" stroke="#7bd37b"/>
+    <text x="670" y="56" fill="#1a5c2a">Сохранить</text><text x="670" y="72" fill="#4f8c4f" font-size="10">копия .sdlxliff</text>
+    <line x1="130" y1="60" x2="158" y2="60" stroke="#1a3d7c" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="280" y1="60" x2="308" y2="60" stroke="#1a3d7c" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="430" y1="60" x2="458" y2="60" stroke="#1a3d7c" stroke-width="2" marker-end="url(#arr)"/>
+    <line x1="580" y1="60" x2="608" y2="60" stroke="#1a3d7c" stroke-width="2" marker-end="url(#arr)"/>
+  </g>
+</svg>
+<figcaption>Рис. 2. Рабочий цикл переводчика в Grumpy CAT</figcaption>
+</figure>
+
+<h2 id="tm">5. Работа с памятью переводов</h2>
+<h3>5.1. Импорт из Trados (.sdltm)</h3>
+<ol>
+<li>Нажмите <b>«Импорт .sdltm»</b> в верхней панели.</li>
+<li>Укажите путь к памяти Trados (файл <code>.sdltm</code>, например <span class="path">C:\Users\Имя\Documents\Studio 2022\Translation Memories\en-ru_common.sdltm</span>).</li>
+<li>Укажите путь для новой базы <code>.catdb</code> (например <span class="path">D:\cat-rust\data\en-ru.catdb</span>).</li>
+</ol>
+<p>Исходный файл Trados открывается только на чтение и остаётся нетронутым. Все единицы перевода переносятся вместе со счётчиками использования; после импорта строится нечёткий индекс.</p>
+
+<figure>
+<svg viewBox="0 0 740 170" xmlns="http://www.w3.org/2000/svg" style="max-width:100%">
+  <defs><marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1a3d7c"/></marker></defs>
+  <g font-family="Segoe UI" font-size="11" text-anchor="middle">
+    <rect x="15" y="30" width="150" height="64" rx="8" fill="#fff" stroke="#999"/>
+    <text x="90" y="55" fill="#333" font-weight="bold">Trados .sdltm</text>
+    <text x="90" y="70" fill="#777" font-size="9">SQLite</text>
+    <text x="90" y="82" fill="#777" font-size="9">только чтение</text>
+    <rect x="220" y="30" width="150" height="64" rx="8" fill="#fff" stroke="#999"/>
+    <text x="295" y="55" fill="#333" font-weight="bold">Импортёр</text>
+    <text x="295" y="70" fill="#777" font-size="9">cat-sdltm</text>
+    <text x="295" y="82" fill="#777" font-size="9">565 ТУ → модель</text>
+    <rect x="425" y="30" width="150" height="64" rx="8" fill="#fff" stroke="#999"/>
+    <text x="500" y="55" fill="#333" font-weight="bold">База .catdb</text>
+    <text x="500" y="70" fill="#777" font-size="9">SQLite + индекс</text>
+    <text x="500" y="82" fill="#777" font-size="9">vocab + fuzzy_index</text>
+    <rect x="610" y="30" width="115" height="64" rx="8" fill="#fff" stroke="#999"/>
+    <text x="667" y="55" fill="#333" font-weight="bold">Поиск</text>
+    <text x="667" y="70" fill="#777" font-size="9">rayon, параллельно</text>
+    <text x="667" y="82" fill="#777" font-size="9">штраф-модель</text>
+    <line x1="165" y1="62" x2="218" y2="62" stroke="#1a3d7c" stroke-width="2" marker-end="url(#arr2)"/>
+    <line x1="370" y1="62" x2="423" y2="62" stroke="#1a3d7c" stroke-width="2" marker-end="url(#arr2)"/>
+    <line x1="575" y1="62" x2="608" y2="62" stroke="#1a3d7c" stroke-width="2" marker-end="url(#arr2)"/>
+    <rect x="120" y="120" width="500" height="34" rx="6" fill="#f0f4fa" stroke="#c9d4e5"/>
+    <text x="370" y="141" fill="#4f6fa5" font-size="11">Так же работает импорт TMX: cat-formats → .catdb (языки сохраняются)</text>
+  </g>
+</svg>
+<figcaption>Рис. 3. Конвейер импорта памяти переводов</figcaption>
+</figure>
+
+<h3>5.2. Совпадения</h3>
+<p>Щёлкните по сегменту в сетке — панель справа покажет совпадения из подключённой ТМ:</p>
+<ul>
+<li><b>100 %</b> — точное совпадение (источник совпадает целиком);</li>
+<li><b>50–99 %</b> — нечёткие совпадения с указанием применённых штрафов (numbers, length).</li>
+</ul>
+<figure>
+<svg viewBox="0 0 420 170" xmlns="http://www.w3.org/2000/svg" style="max-width:100%">
+  <g font-family="Segoe UI" font-size="11">
+    <rect x="8" y="8" width="404" height="58" rx="6" fill="#f0f7ff" stroke="#4f8cff"/>
+    <text x="18" y="28" fill="#1a5c8c" font-weight="bold" font-size="13">83.9%</text>
+    <text x="80" y="28" fill="#777" font-size="10">штраф: numbers</text>
+    <text x="18" y="44" fill="#555">Источник ТМ: Address: NOVI SAD, ZADRUZNA <tspan font-weight="bold">30</tspan></text>
+    <text x="18" y="58" fill="#222">Перевод: Адрес: НОВЫЙ САД, ЗАДРУЖНА, 30</text>
+    <rect x="8" y="74" width="404" height="58" rx="6" fill="#f7f7f7" stroke="#ccc"/>
+    <text x="18" y="94" fill="#1a5c8c" font-weight="bold" font-size="13">100%</text>
+    <text x="18" y="110" fill="#555">Источник ТМ: DATE: 03.10.2024</text>
+    <text x="18" y="124" fill="#222">Перевод: ДАТА: 03.10.2024</text>
+  </g>
+</svg>
+<figcaption>Рис. 4. Совпадения ТМ: нечёткое (83.9 %, штраф за различие чисел) и точное (100 %)</figcaption>
+</figure>
+<p>Клик по карточке совпадения <b>вставляет перевод</b> в целевой сегмент текущей строки.</p>
+<div class="note">Скоринг построен по модели Trados: базовая схожесть по токенам (F1), затем вычитаются
+штрафы — за расхождение длины и за несовпадающие числа (даты, артикулы, цены), поэтому «80 %»
+в Grumpy CAT близко по смыслу к «80 %» в Trados.</div>
+
+<h3>5.3. Предперевод документа из ТМ</h3>
+<p>Кнопка <b>«Предперевод»</b> (рядом с импортом ТМ) заполняет переводы для всех сегментов открытого документа из выбранной памяти переводов:</p>
+<ul>
+<li>Порог совпадения задаётся числом рядом с кнопкой (по умолчанию 70%).</li>
+<li>Точные совпадения (100%) вставляются со статусом <b>Translated</b>; нечёткие — со статусом <b>Draft</b> (на доработку переводчику).</li>
+<li>Уже переведённые сегменты не трогаются. Результат сохраняется в копию <code>имя-pretrans.sdlxliff</code> — оригинал остаётся неизменным.</li>
+<li>Протокол: программа сообщит, сколько сегментов было заполнено и сколько из них точных.</li>
+</ul>
+
+<h2 id="doc">6. Работа с документами</h2>
+<h3>6.1. Открытие</h3>
+<p>Инлайн-теги в сетке отображаются как <b>визуальные чипы</b> (цветные плашки моноширинным шрифтом) — при наведении показывается исходное содержимое тега. Так текст читается как в Trados, но маркеры не теряются при редактировании.</p>
+<p>Рядом с полями путей есть кнопки <b>«…»</b> — они открывают стандартный диалог выбора файла (документ, память переводов, глоссарий). После выбора файл открывается сразу.</p>
+<h3>MT-коннекторы, real-time QA, RegEx и лимиты</h3>
+<p><b>Параметры → Машинный перевод</b>: выбор провайдера — OpenAI-совместимый (endpoint+ключ+модель), <b>DeepL</b> (ключ api-free/api.deepl.com), <b>Google Cloud Translation</b> или <b>Microsoft Translator</b> (ключ + регион). Все работают в одиночном и батч-режиме.</p>
+<p><b>QA-профиль</b> (Параметры): выбор проверок (теги, числа, пунктуация, дословность) и <b>real-time QA</b> — замечания показываются под полем перевода прямо при наборе. Кнопка <b>«Отчёт в файл…»</b> в QA-панели сохраняет полный отчёт по документу. <b>Лимиты</b>: счётчик символов перевода с предупреждением при подтверждении.</p>
+<p><b>Поиск и замена</b>: флажок <b>RegEx</b> включает регулярные выражения (с проверкой корректности шаблона).</p>
+<h3>Проекты, выравнивание и удобства</h3>
+<p><b>Drag&drop</b>: перетащите файл в окно — .sdlxliff/.xlf откроются как документ, .catdb — как ТМ, .sdlppx/.mqxlz — как пакет. Расширения .sdlxliff/.xlf/.xliff/.catdb/.sdlppx/.mqxlz ассоциируются с программой при установке.</p>
+<p><b>Мастера → Предперевод по папке…</b> — предперевод всех двуязычных файлов папки из открытой ТМ одним запуском.</p>
+<p><b>Мастера → Выравнивание документов в ТМ…</b>: выберите исходный документ и его перевод (TXT/DOCX/MD/PO, одинаковый порядок абзацев) — программа сопоставит предложения и добавит пары в ТМ с контекстом (для CM).</p>
+<p><b>Вид → Предпросмотр документа…</b> — исходный текст целиком с тегами и подсветкой терминов.</p>
+<p><b>Нечёткое автопропускание</b>: при пороге ниже 100% в «Параметры → Автопропускание» перевод распространяется и на похожие источники (сходство по словам ≥ порога), с пометкой в комментарии сегмента.</p>
+<h3>Пакеты проектов и форматы обмена</h3>
+<p><b>Мастера → Открыть пакет проекта (.sdlppx / .mqxlz)…</b> — распаковывает пакет агентства в папку рядом с ним и открывает первый документ (остальные пути показываются). После перевода: <b>Файл → Экспорт пакета возврата…</b> — собирает ZIP-возврат с той же структурой (.sdlrpx / return .mqxlz).</p>
+<p>Читаются и пишутся универсальные <b>XLIFF 1.2</b> и <b>XLIFF 2.0</b> (.xlf / .xliff / .mqxliff): seg-source/mrk, теги g/x/ph/bpt/ept, примечания → комментарии сегмента, состояния → статусы (translated/reviewed/final). Ограничение: ICU-plurals передаются как обычный текст.</p>
+<h3>Обслуживание ТМ</h3>
+<p><b>Мастера → Обслуживание ТМ…</b>: постраничный список ТУ с поиском, правка перевода, удаление, дедупликация (одинаковые источник+перевод), экспорт выборки/всей памяти в TMX.</p>
+<h3>Режим ревью</h3>
+<p><b>Правка → Режим ревью</b>: при правке уже подтверждённого сегмента в его комментарий дописывается след правки («ревью дата: старое → новое») — аудитория видна в Trados через комментарии. Статус остаётся на усмотрение рецензента (Перевод утверждён / Отклонён перевод).</p>
+<h3>Верхнее меню</h3>
+<p>Меню построено по образцу Trados: <b>Файл</b> (открыть/сохранить документ, предперевод, выход), <b>Правка</b> (копировать источник в перевод, очистить перевод, QA, смена статуса сегмента), <b>Размещение</b> (панели, размер шрифта сетки), <b>Дополнительно</b> (параметры, MT-перевод), <b>Мастера</b> (импорт .sdltm / TMX, загрузка TBX), <b>Справка</b> (о программе).</p>
+<h3>Клавиатурные сокращения</h3>
+<p><b>Ctrl+Enter</b> — подтвердить сегмент («Переведено») и перейти к следующему непереведённому; <b>Ctrl+Shift+Enter</b> — подтвердить и перейти к следующему по порядку; <b>Alt+Ins</b> — скопировать источник в перевод; <b>F3</b> — конкорданс по выделенному слову; <b>Ctrl+S</b> — сохранить.</p>
+<h3>Фильтры, поиск и статистика</h3>
+<p>Кнопка <b>«Фильтр»</b> раскрывает панель фильтров сетки: по статусам, по тексту (источник и перевод), «только непереведённые», «совпадение ТМ ≥ N%»; счётчик показывает «показано X из Y». <b>«Найти»</b> открывает панель поиска и замены (по переводу с учётом регистра; в источнике — только поиск). <b>«Статистика»</b> показывает слова, сегменты по статусам и готовность; прогресс-полоса у строки документа обновляется постоянно. При несохранённых правках открытие нового документа предупреждает.</p>
+<h3>Контекстные совпадения (CM) и обновление ТМ</h3>
+<p>Кнопка <b>«В ТМ»</b> в редакторе добавляет пару в память с контекстом (предыдущий сегмент); <b>«Обновить ТМ»</b> добавляет все переведённые сегменты документа. Совпадения с контекстом показываются бейджем <b>CM 102%</b> и при включённой автоподстановке вставляются первыми — это аналог Context Match Trados.</p>
+<h3>AutoSuggest и термины</h3>
+<p>При наборе перевода появляются подсказки из глоссария и ТМ (Tab — вставить). Термины глоссария подсвечиваются в источнике — в сетке и в редакторе.</p>
+<h3>Комментарии и правка структуры</h3>
+<p>Комментарий сегмента хранится в .sdlxliff (виден в Trados) и помечается точкой в колонке «Статус». <b>«Объединить»</b> соединяет сегмент со следующим, <b>«Разделить»</b> режет по границе предложения, ближайшей к позиции курсора. QA может проверять сегмент при подтверждении (Параметры → Автоматизация). Несколько ТМ подключаются списком в Параметрах (первая — приоритетная). Тема переключается: Вид → Тёмная / светлая тема.</p>
+<h3>Редактор сегмента</h3>
+<p>Под сеткой находится <b>редактор сегмента</b>: источник (только чтение), поле перевода, кнопки «Источник→Перевод», «Очистить», «Применить» и <b>выбор статуса</b> как в Trados: Не переведён, Черновик, Переведено, Перевод утверждён, Отклонён перевод, Утверждён, Отклонена подпись. Смена статуса в списке применяется сразу; цвета статусов видны в колонке «Статус» (черновик — оранжевый, переведено — зелёный, утверждён — жирный зелёный, отклонён — красный).</p>
+<h3>Параметры (Дополнительно → Параметры…)</h3>
+<ul>
+<li><b>Машинный перевод</b>: endpoint, API-ключ, модель — настраивается один раз и хранится локально; из панели инструментов MT убран.</li>
+<li><b>Автоматизация</b>: искать совпадения при смене сегмента (по умолчанию вкл); подставлять наиболее точное совпадение (100%) в пустой перевод; менять статус на «Переведено» при подстановке.</li>
+<li><b>Орфография</b>: проверка перевода по словарю Hunspell (.dic; например, словари LibreOffice <code>…\share\extensions\dict-ru\ru_RU.dic</code>) или по списку слов (.txt). Правила пропуска: слова ПРОПИСНЫМИ БУКВАМИ, слова и URL-адреса, слова с цифрами. Результат — в QA-панели, раздел «Орфография»: клик по незнакомому слову добавляет его в пользовательский словарь (хранится локально). Словарь: кнопка <b>«Найти LibreOffice»</b> подхватывает словари установленного LibreOffice; кнопки <b>«Скачать ru_RU» / «Скачать en_US»</b> загружают словари из официального репозитория LibreOffice (github.com/LibreOffice/dictionaries, лицензии BSD/MIT; расширение .aff не требуется — программа использует словарь как список слов).</li>
+<li><b>Автопропускание</b>: при применении перевода (или выборе совпадения) он автоматически распространяется на все сегменты с идентичным источником и пустым переводом; опционально им сразу присваивается статус «Переведено». Также доступно вручную: Правка → Распространить перевод.</li>
+</ul>
+<p>В поле «Документ» укажите путь к двуязычному файлу <code>.sdlxliff</code> (например, сегментированный файл из проекта Trados Studio) и нажмите <b>«Открыть»</b>. Программа прочитает сегментацию <code>mrk mtype="seg"</code>, статусы <code>sdl:seg-defs</code> и инлайн-теги <code>bpt/ept/ph</code> (теги отображаются маркерами вида <code>{&lt;b&gt;}</code>). Для документов без тегов включите флажок <b>«по предложениям»</b> — длинные абзацы будут разбиты на сегменты-предложения (работает с .docx, .md, .po; учитываются аббревиатуры на русском и английском, инициалы, десятичные числа и даты). Сегменты с инлайн-тегами разбиваются только если каждый тег остаётся целиком внутри одного предложения — иначе абзац сохраняется как один сегмент, чтобы не нарушить структуру тегов.</p>
+<h3>6.2. Редактирование и сохранение</h3>
+<ol>
+<li>Выберите сегмент, вставьте совпадение из ТМ (или готовый перевод через конкорданс).</li>
+<li>Нажмите <b>«Сохранить»</b>. По умолчанию предлагается копия вида <code>имя-catrust.sdlxliff</code> рядом с оригиналом.</li>
+</ol>
+<div class="warn">В текущей версии сохраняется новая структурно корректная копия .sdlxliff, а не
+байт-в-байт редактирование исходного файла: предпросмотр (internal-file) и служебные элементы
+Trados в копию не переносятся. Оригинальный файл не изменяется.</div>
+
+<h2 id="conc">7. Конкорданс</h2>
+<p>В правой панели ниже списка совпадений находится поиск конкорданса. Введите слово или фразу — программа покажет до 20 единиц перевода, содержащих её в источнике, упорядоченных по частоте использования. Клик по строке вставляет её перевод в текущий сегмент. Пример: поиск <code>INVOICE</code> по демонстрационной ТМ мгновенно находит «СЧЕТ №…».</p>
+
+<h2 id="qa">8. QA-проверки</h2>
+<p>Кнопка <b>«QA-проверка»</b> на панели инструментов прогоняет весь открытый документ через набор автоматических проверок качества (аналог верификации Trados). Результаты появляются в правой панели внизу; клик по строке немедленно переходит к проблемному сегменту.</p>
+<table>
+<tr><th>Проверка</th><th>Уровень</th><th>Описание</th></tr>
+<tr><td><code>empty_target</code></td><td><b style="color:#e5484d">Ошибка</b></td><td>Перевод отсутствует (пустой target).</td></tr>
+<tr><td><code>tag_mismatch</code></td><td><b style="color:#e5484d">Ошибка</b></td><td>Инлайн-теги потеряны или идут в другом порядке.</td></tr>
+<tr><td><code>number_mismatch</code></td><td>Предупреждение</td><td>Числа в переводе не соответствуют оригиналу (порядок не важен).</td></tr>
+<tr><td><code>punctuation_mismatch</code></td><td>Предупреждение</td><td>Потеряна начальная/конечная пунктуация. Кавычки всех типов считаются эквивалентными (« » ≈ " "), тире — тоже (– ≈ — ≈ -), поэтому добавления переводчика ложных срабатываний не дают.</td></tr>
+<tr><td><code>same_as_source</code></td><td>Предупреждение</td><td>Перевод дословно совпадает с исходным текстом (часто это нормально — имена собственные; проверьте глазами).</td></tr>
+</table>
+<div class="warn">Проверка сегментов без перевода (target отсутствует) считается ошибкой только для сегментов с заполненным источником.</div>
+
+<h2 id="terms">9. Терминология (TBX)</h2>
+<p>Программа читает глоссарии в формате <b>TBX</b> (TermBase eXchange) — стандартном формате обмена терминами. Нажмите <b>«Загрузить»</b> в блоке «Термины» правой панели и укажите путь к <code>.tbx</code>.</p>
+<ul>
+<li>При выборе сегмента программа автоматически находит термины глоссария в исходном тексте (без учёта регистра) и показывает пары «термин → перевод».</li>
+<li>Клик по паре заменяет термин в переводе текущего сегмента (или вставляет перевод термина, если перевод ещё пуст).</li>
+<li>Запись TBX с двумя и более языками даёт пары «первый язык → каждый из остальных».</li>
+</ul>
+<div class="warn">Каждая терминологическая запись ищется вхождением подстроки: короткие или совпадающие вложенные термины могут давать лишние пары — проверяйте перед вставкой.</div>
+
+<h2 id="mt">10. Машинный перевод (MT)</h2>
+<p>Программа подключается к любому провайдеру перевода, говорящему на протоколе OpenAI <code>/v1/chat/completions</code> — это сам OpenAI, OpenRouter, большинство локальных серверов (Ollama, LM Studio, llama.cpp server) и корпоративные шлюзы.</p>
+<h3>10.1. Настройка</h3>
+<ol>
+<li>В панели инструментов заполните три поля: <b>endpoint</b> (полный URL, например <code>https://api.openai.com/v1/chat/completions</code>), <b>API-ключ</b> и <b>модель</b> (например <code>gpt-4o-mini</code>).</li>
+<li>Настройки сохраняются локально (localStorage браузера) и восстанавливаются при запуске. Ключ не покидает ваш компьютер, кроме как при запросе к провайдеру.</li>
+</ol>
+<h3>10.2. Использование</h3>
+<ol>
+<li>Выберите сегмент и нажмите <b>«MT→сегмент»</b>. Перевод подставится в target — дальше его можно править и сохранить.</li>
+<li>Язык перевода берётся из заголовка сетки (например <code>ru-RU</code>) и передаётся провайдеру в системном промпте.</li>
+<li>Соседние сегменты (предыдущий и следующий) передаются как контекст с пометкой «не переводить» — MT учитывает связность текста (род, времена, термины из соседних строк).</li>
+</ol>
+<h3>10.3. Батч-перевод и терминология</h3>
+<ul>
+<li>Кнопка <b>«MT→все пустые»</b> переводит последовательно все сегменты без перевода; прогресс показывается в строке документа. Уже переведённые и отредактированные вручную сегменты не трогаются. По завершении нажмите <b>«Сохранить»</b> и прогоните <b>QA-проверку</b>.</li>
+<li>Если загружен глоссарий TBX, найденные в сегменте термины передаются провайдеру как <b>обязательная терминология</b> в системном промпте — MT использует именно их варианты перевода.</li>
+</ul>
+<div class="warn">Не отправляйте через MT конфиденциальные тексты, если провайдер не даёт гарантий обработки данных. Для локального MT укажите endpoint локального сервера (например <code>http://127.0.0.1:8080/v1/chat/completions</code>) — тогда текст не покидает машину.</div>
+
+<h2 id="cli">11. Консольная утилита cattool</h2>
+<p>Утилита устанавливается рядом с программой и доступна из командной строки для пакетной обработки:</p>
+<pre>cattool import-sdltm "C:\...\en-ru_common.sdltm" "D:\tm\en-ru.catdb"
+cattool import-tmx   "C:\...\archive.tmx"      "D:\tm\en-ru.catdb"
+cattool export-tmx   "D:\tm\en-ru.catdb"       "D:\tm\en-ru_export.tmx"
+cattool read-sdlxliff "C:\...\документ.sdlxliff"
+cattool read-po      "C:\...\strings.po"
+cattool read-md      "D:\docs\guide.md"
+cattool qa-check     "C:\...\документ.sdlxliff"
+cattool search       "D:\tm\en-ru.catdb" "запрос для поиска"</pre>
+<table>
+<tr><th>Команда</th><th>Действие</th></tr>
+<tr><td><code>info &lt;in.sdltm&gt;</code></td><td>метаданные памяти Trados и число читаемых ТУ</td></tr>
+<tr><td><code>import-sdltm</code></td><td>импорт ТМ Trados в .catdb (с перестройкой индекса)</td></tr>
+<tr><td><code>import-tmx</code></td><td>импорт TMX 1.4b в .catdb</td></tr>
+<tr><td><code>export-tmx</code></td><td>экспорт .catdb в TMX (совместим с другими CAT)</td></tr>
+<tr><td><code>read-sdlxliff</code></td><td>сводка по двуязычному документу и превью первых сегментов</td></tr>
+<tr><td><code>read-po</code></td><td>сводка по .po (gettext): записи msgid/msgstr, формы множественного числа</td></tr>
+<tr><td><code>read-md</code></td><td>сводка по Markdown: абзацы/заголовки/списки как сегменты</td></tr>
+<tr><td><code>read-docx</code></td><td>сводка по .docx (Word): абзацы как сегменты; флаг <code>--sentences</code> разбивает абзацы на предложения (также для read-md, read-po)</td></tr>
+<tr><td><code>read-tbx</code></td><td>список терминологических пар из глоссария TBX</td></tr>
+<tr><td><code>qa-check</code></td><td>пакетная QA-верификация .sdlxliff (те же проверки, что и в интерфейсе)</td></tr>
+<tr><td><code>search</code></td><td>точный + нечёткий поиск по ТМ с показом штрафов</td></tr>
+</table>
+
+<h2 id="arch">12. Архитектура и форматы данных</h2>
+<figure>
+<svg viewBox="0 0 740 240" xmlns="http://www.w3.org/2000/svg" style="max-width:100%">
+  <g font-family="Segoe UI" font-size="11" text-anchor="middle">
+    <rect x="250" y="12" width="240" height="44" rx="8" fill="#e8f0fe" stroke="#4f8cff"/>
+    <text x="370" y="33" fill="#1a3d7c" font-weight="bold">UI (WebView)</text>
+    <text x="370" y="47" fill="#4f6fa5" font-size="9">виртуальная сетка · панель ТМ · конкорданс</text>
+    <rect x="250" y="76" width="240" height="44" rx="8" fill="#fdeef0" stroke="#e66a6a"/>
+    <text x="370" y="97" fill="#7c1a1a" font-weight="bold">Tauri 2</text>
+    <text x="370" y="111" fill="#a5606f" font-size="9">команды: tm_search · read/write_bilingual · …</text>
+    <rect x="30" y="140" width="210" height="50" rx="8" fill="#eef7ee" stroke="#7bd37b"/>
+    <text x="135" y="160" fill="#1a5c2a" font-weight="bold">cat-tm</text>
+    <text x="135" y="175" fill="#4f8c4f" font-size="9">SQLite ТМ · vocab-индекс · rayon · штрафы</text>
+    <rect x="265" y="140" width="210" height="50" rx="8" fill="#eef7ee" stroke="#7bd37b"/>
+    <text x="370" y="160" fill="#1a5c2a" font-weight="bold">cat-formats</text>
+    <text x="370" y="175" fill="#4f8c4f" font-size="9">TMX 1.4b · XLIFF/SDLXLIFF reader-writer</text>
+    <rect x="500" y="140" width="210" height="50" rx="8" fill="#eef7ee" stroke="#7bd37b"/>
+    <text x="605" y="160" fill="#1a5c2a" font-weight="bold">cat-sdltm</text>
+    <text x="605" y="175" fill="#4f8c4f" font-size="9">чтение родных ТМ Trados (read-only)</text>
+    <rect x="240" y="205" width="260" height="26" rx="8" fill="#fff" stroke="#999"/>
+    <text x="370" y="222" fill="#555" font-size="9">cat-core: сегменты · теги · токенизация</text>
+    <line x1="370" y1="56" x2="370" y2="74" stroke="#1a3d7c" stroke-width="2"/>
+    <line x1="370" y1="120" x2="135" y2="138" stroke="#1a3d7c" stroke-width="2"/>
+    <line x1="370" y1="120" x2="370" y2="138" stroke="#1a3d7c" stroke-width="2"/>
+    <line x1="370" y1="120" x2="605" y2="138" stroke="#1a3d7c" stroke-width="2"/>
+  </g>
+</svg>
+<figcaption>Рис. 5. Архитектура: тяжёлый движок на Rust, интерфейс в системном WebView</figcaption>
+</figure>
+<h3>Совместимость с файлами</h3>
+<table>
+<tr><th>Формат</th><th>Чтение</th><th>Запись</th><th>Источник</th></tr>
+<tr><td><code>.sdltm</code> (Trados ТМ, SQLite)</td><td>✔ (read-only)</td><td>—</td><td>cat-sdltm</td></tr>
+<tr><td><code>.catdb</code> (родная ТМ, SQLite)</td><td>✔</td><td>✔</td><td>cat-tm</td></tr>
+<tr><td><code>.sdlxliff</code> (Trados двуязычный)</td><td>✔</td><td>✔ (структурно)</td><td>cat-formats</td></tr>
+<tr><td><code>.tmx</code> 1.4b</td><td>✔</td><td>✔</td><td>cat-formats</td></tr>
+<tr><td><code>.po</code> (gettext)</td><td>✔</td><td>✔</td><td>cat-formats (CLI read-po)</td></tr>
+<tr><td><code>.md</code> (Markdown)</td><td>✔</td><td>✔ (структурно)</td><td>cat-formats (CLI read-md)</td></tr>
+<tr><td><code>.docx</code> (Word)</td><td>✔</td><td>✔ (экспорт)</td><td>cat-formats (CLI read-docx)</td></tr>
+<tr><td><code>.tbx</code> (терминология)</td><td>✔</td><td>—</td><td>cat-formats (CLI read-tbx)</td></tr>
+</table>
+<p>Markdown: один сегмент = один абзац/заголовок/пункт списка; заголовки, маркеры списков и цитаты сохраняются, код-блоки и таблицы проходят сквозь конвейер без изменений. PO: каждая запись msgid/msgstr — отдельный сегмент; формы множественного числа (msgid_plural) дают дополнительный сегмент.</p>
+<p>Родная база <code>.catdb</code> — обычный SQLite: таблицы <code>tus</code>, <code>vocab</code>, <code>fuzzy_index</code>, <code>meta</code>. Нечёткий индекс построен по принципу, снятому с Trados при реверс-инжиниринге (словарь токенов + бакеты по частоте, аналог <code>fuzzy_data fi1/fi2/fi4/fi8</code>), но реализован плотно в памяти и ищется параллельно в потоках CPU.</p>
+
+<h2 id="trouble">13. Устранение неполадок</h2>
+<table>
+<tr><th>Симптом</th><th>Причина и решение</th></tr>
+<tr><td>Окно не открывается / серый экран</td><td>Версии 0.1.0, собранные до 18.12.2026 19:00: установщик не копировал WebView2Loader.dll — переустановите программу свежим установщиком. Если после этого окна нет — установите «WebView2 Runtime Evergreen» с сайта Microsoft (в Windows 11 он предустановлен).</td></tr>
+<tr><td>«file not found» при открытии ТМ</td><td>Проверьте путь; база <code>.catdb</code> создаётся только командами импорта.</td></tr>
+<tr><td>Совпадений нет, хотя ТМ открыта</td><td>После пакетного импорта через <code>cattool</code> индекс строится автоматически; если база редактировалась сторонними средствами — выполните переимпорт.</td></tr>
+<tr><td>Кириллица в поиске не находит</td><td>Токены нормализуются в нижний регистр; убедитесь, что ищете слово целиком или подстроку (конкорданс ищет подстроку).</td></tr>
+<tr><td>ТМ Trados «не видит» новые TU, добавленные в Studio после импорта</td><td>Это снимок на момент импорта. Повторите импорт, чтобы обновить копию.</td></tr>
+<tr><td>Приложение запускается, но импорт .sdltm выдаёт ошибку SQLite</td><td>Файл занят Trados (Studio запущена и держит базу). Закройте Studio и повторите.</td></tr>
+</table>
+
+<h2 id="limits">14. Ограничения текущей версии (0.1)</h2>
+<ul>
+<li>Инлайн-теги в редакторе отображаются маркерами <code>{&lt;b&gt;}</code>; визуальный WYSIWYG-предпросмотр будет добавлен в следующих версиях.</li>
+<li>DOCX: чтение сохраняет весь текст документа (абзацы = сегменты); запись создаёт новый документ с простым форматированием — стили, таблицы и картинки оригинала не переносятся.</li>
+<li>Сегментация .sdlxliff всегда берётся из файла (как в Trados); собственная разбивка по предложениям применяется к .docx/.md/.po по флажку «по предложениям» (тегированные абзацы режутся только при сохранении целостности тегов).</li>
+<li>Батч-MT работает последовательно (скорость зависит от провайдера); контекст передаётся на один сегмент в каждую сторону.</li>
+<li>Сохранение .sdlxliff — структурно корректная копия без переноса предпросмотра оригинала.</li>
+<li>Терминология (TBX/termbases), автоподстановка, QA-проверки и фильтры DOCX/PO — в планах (см. README).</li>
+<li>Родная ТМ хранит текст и теги; поля ТМ Trados (атрибуты, picklist) при импорте переносятся в текст, но не как метаполя.</li>
+</ul>
+
+<hr>
+<p style="color:#888; font-size:12px">Grumpy CAT 0.1.0 · Ядро: Rust (cat-core / cat-tm / cat-formats / cat-sdltm / cat-cli) · Оболочка: Tauri 2 · Лицензия: MIT. Программа не связана с RWS/SDL; Trados и SDLXLIFF — товарные знаки их владельцев.</p>
+</body>
+</html>

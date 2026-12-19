@@ -1,0 +1,17 @@
+# build artifacts
+engine/target/
+app/src-tauri/target/
+dist/
+tools/
+
+# local tooling
+.playwright-cli/
+unslop*.png
+
+# proprietary sample data and internal reverse-engineering notes
+analysis/samples/
+analysis/competitive/
+
+# os junk
+.DS_Store
+Thumbs.db

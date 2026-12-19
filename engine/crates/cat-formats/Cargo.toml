@@ -1,0 +1,13 @@
+[package]
+name = "cat-formats"
+description = "CAT file formats: TMX 1.4b, XLIFF 1.2, SDLXLIFF reader/writer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cat-core = { path = "../cat-core" }
+anyhow.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+quick-xml = { version = "0.36", features = ["serialize"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }

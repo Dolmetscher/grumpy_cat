@@ -1,0 +1,16 @@
+[package]
+name = "cat-tm"
+description = "Translation memory engine: SQLite storage, vocab fuzzy index, parallel matching"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cat-core = { path = "../cat-core" }
+anyhow.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+rusqlite.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+cat-sdltm = { path = "../cat-sdltm" }

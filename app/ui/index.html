@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Grumpy CAT</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav id="menubar">
+    <div class="menu"><button class="menu-title">Файл</button>
+      <div class="dropdown">
+        <button data-act="open-doc">Открыть документ…</button>
+        <button data-act="save-doc">Сохранить документ</button>
+        <hr/>
+        <button data-act="pretrans">Предперевод из ТМ…</button>
+        <hr/>
+        <button data-act="exit">Выход</button>
+      </div>
+    </div>
+    <div class="menu"><button class="menu-title">Правка</button>
+      <div class="dropdown">
+        <button data-act="toggle-review">Режим ревью</button>
+        <hr/>
+        <button data-act="copy-source">Копировать источник в перевод</button>
+        <button data-act="clear-target">Очистить перевод</button>
+        <hr/>
+        <button data-act="propagate">Распространить перевод на одинаковые сегменты</button>
+        <hr/>
+        <button data-act="qa">QA-проверка сегментов</button>
+        <hr/>
+        <button data-act="st-ns">Статус: Не переведён</button>
+        <button data-act="st-draft">Статус: Черновик</button>
+        <button data-act="st-tr">Статус: Переведено</button>
+        <button data-act="st-atr">Статус: Перевод утверждён</button>
+        <button data-act="st-rej">Статус: Отклонён перевод</button>
+        <button data-act="st-apr">Статус: Утверждён</button>
+      </div>
+    </div>
+    <div class="menu"><button class="menu-title">Размещение</button>
+      <div class="dropdown">
+        <button data-act="toggle-side">Показать/скрыть панель совпадений</button>
+        <button data-act="font-up">Крупнее шрифт сетки</button>
+        <button data-act="font-down">Мельче шрифт сетки</button>
+      </div>
+    </div>
+    <div class="menu"><button class="menu-title">Дополнительно</button>
+      <div class="dropdown">
+        <button data-act="settings">Параметры…</button>
+        <hr/>
+        <button data-act="mt-seg">MT→перевести сегмент</button>
+        <button data-act="mt-batch">MT→перевести все пустые</button>
+      </div>
+    </div>
+    <div class="menu"><button class="menu-title">Вид</button>
+      <div class="dropdown">
+        <button data-act="noop" class="disabled">Источник / Перевод — сетка</button>
+      </div>
+    </div>
+    <div class="menu"><button class="menu-title">Мастера</button>
+      <div class="dropdown">
+        <button data-act="open-tm">Открыть память переводов (.catdb)…</button>
+        <button data-act="open-pkg">Открыть пакет проекта (.sdlppx / .mqxlz)…</button>
+        <button data-act="export-return">Экспорт пакета возврата…</button>
+        <button data-act="tm-maint">Обслуживание ТМ…</button>
+        <button data-act="align-tm">Выравнивание документов в ТМ…</button>
+        <button data-act="pretranslate-folder">Предперевод по папке…</button>
+        <hr/>
+        <button data-act="import-sdltm">Импорт памяти Trados (.sdltm)…</button>
+        <button data-act="import-tmx">Импорт TMX…</button>
+        <button data-act="load-tbx">Загрузить глоссарий (TBX)…</button>
+      </div>
+    </div>
+    <div class="menu"><button class="menu-title">Справка</button>
+      <div class="dropdown">
+        <button data-act="about">О программе</button>
+      </div>
+    </div>
+  </nav>
+
+  <header id="toolbar">
+    <div class="group">
+      <label>Инструменты:</label>
+      <button id="btnFind" title="Поиск и замена">Найти</button>
+      <button id="btnStats" title="Статистика документа">Статистика</button>
+      <button id="filterToggle" title="Показать/скрыть фильтры">Фильтр</button>
+      <button id="btnQaCheck" title="Проверка тегов, чисел, пунктуации по документу">QA-проверка</button>
+      <label class="cb" title="Разбивать на сегменты по предложениям"><input id="sentencesCb" type="checkbox" /> по предложениям</label>
+      <span class="status-info"><span id="docInfo"></span> <span id="tmInfo" class="mono"></span> <span id="progressWrap"><span id="progressBar"><span id="progressFill"></span></span><span id="progressPct"></span></span></span>
+    </div>
+    <div class="group hidden" id="filterBar">
+      <label>Фильтр:</label>
+      <select id="filterStatuses" multiple size="1" title="Статусы (удерживайте Ctrl для нескольких)" style="height:28px;width:160px">
+        <option value="Draft">Черновик</option>
+        <option value="Translated">Переведено</option>
+        <option value="ApprovedTranslation">Перевод утверждён</option>
+        <option value="RejectedTranslation">Отклонён</option>
+        <option value="ApprovedSignOff">Утверждён</option>
+      </select>
+      <input id="filterText" type="text" placeholder="содержит текст…" style="width:170px" />
+      <label class="cb"><input id="filterUntranslated" type="checkbox" /> только непереведённые</label>
+      <label class="cb">ТМ ≥ <input id="filterTmMin" type="number" value="0" min="0" max="100" style="width:52px" />%</label>
+      <button id="filterReset">Сброс</button>
+      <span id="filterCount" class="mono"></span>
+    </div>
+    <div class="group hidden" id="docControls">
+      <input id="docPath" type="text" placeholder="путь к .sdlxliff" />
+      <button id="btnBrowseDoc" title="Выбрать двуязычный документ">…</button>
+      <button id="btnOpenDoc">Открыть</button>
+      <button id="btnSaveDoc">Сохранить</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="leftCol">
+      <div id="gridWrap">
+      <div id="gridHeader">
+        <span class="col num">#</span>
+        <span class="col src">Источник</span>
+        <span class="col trg">Перевод</span>
+        <span class="col status">Статус</span>
+      </div>
+      <div id="gridViewport">
+        <div id="gridSpacer"></div>
+        <div id="gridRows"></div>
+      </div>
+    </div>
+      <div id="editor">
+        <div class="ed-src-row">
+          <span class="ed-label">Источник</span>
+          <div id="edSource"></div>
+        </div>
+        <div class="ed-trg-row">
+          <span class="ed-label">Перевод</span>
+          <textarea id="edTarget" rows="3" placeholder="Перевод сегмента…"></textarea>
+        </div>
+        <div class="ed-cmt-row">
+          <span class="ed-label">Комментарий</span>
+          <input id="edComment" type="text" placeholder="комментарий к сегменту (сохраняется в sdlxliff)" />
+        </div>
+        <div class="ed-actions">
+          <button id="edApply">Применить</button>
+          <button id="edAddTm" title="Добавить пару в ТМ с контекстом (для CM)">В ТМ</button>
+          <button id="edCopySrc" title="Скопировать источник в перевод">Источник→Перевод</button>
+          <button id="edClear" title="Очистить перевод">Очистить</button>
+          <select id="edStatus" title="Статус сегмента (как в Trados)">
+            <option value="">Не переведён</option>
+            <option value="Draft">Черновик</option>
+            <option value="Translated">Переведено</option>
+            <option value="ApprovedTranslation">Перевод утверждён</option>
+            <option value="RejectedTranslation">Отклонён перевод</option>
+            <option value="ApprovedSignOff">Утверждён</option>
+            <option value="RejectedSignOff">Отклонена подпись</option>
+          </select>
+          <button id="edMt" title="Перевести сегмент через MT">MT</button>
+          <button id="edMerge" title="Объединить с следующим сегментом">Объединить</button>
+          <button id="edSplit" title="Разделить по границе предложения">Разделить</button>
+          <span id="lenInfo" class="mono"></span>
+          <span id="edInfo"></span>
+        </div>
+        <div id="edQa" class="ed-qa"></div>
+        <div id="asDropdown" class="hidden"></div>
+      </div>
+    </div>
+    <aside id="matchPanel">
+      <h3>Совпадения ТМ</h3>
+      <div id="matchSource"></div>
+      <div id="matchList"></div>
+      <div id="matchActions">
+        <input id="matchThreshold" type="number" value="50" min="0" max="100" />
+        <button id="btnSearchTm">Поиск</button>
+      </div>
+      <h3>Конкорданс</h3>
+      <div id="concordanceBar">
+        <input id="concordanceQuery" type="text" placeholder="слово или фраза…" />
+        <button id="btnConcordance">Найти</button>
+      </div>
+      <div id="concordanceList"></div>
+      <h3>QA-проверки <span id="qaSummary"></span></h3>
+      <div id="qaList"></div>
+      <div class="fd-row"><button id="btnQaReport">Отчёт в файл…</button></div>
+      <h3>Орфография <span id="spellInfo"></span></h3>
+      <div id="spellBar"><button id="btnSpell">Проверить орфографию</button></div>
+      <div id="spellList"></div>
+      <h3>Термины (TBX) <span id="tbxInfo"></span></h3>
+      <div id="termsBar">
+        <input id="tbxPath" type="text" placeholder="путь к .tbx" />
+        <button id="btnBrowseTbx" title="Выбрать глоссарий">…</button>
+        <button id="btnLoadTbx">Загрузить</button>
+      </div>
+      <div id="termsList"></div>
+    </aside>
+  </main>
+
+  <div id="findDlg" class="panel-dialog hidden">
+    <div class="fd-row">
+      <input id="findWhat" type="text" placeholder="Найти…" />
+      <button id="findPrev" title="Назад">↑</button>
+      <button id="findNext" title="Далее">↓</button>
+      <button id="findClose" title="Закрыть">✕</button>
+    </div>
+    <div class="fd-row">
+      <input id="replaceWith" type="text" placeholder="Заменить на…" />
+      <button id="replaceOne">Заменить</button>
+      <button id="replaceAll">Заменить все</button>
+    </div>
+    <div class="fd-row">
+      <label class="cb"><input id="findScope" type="checkbox" /> в переводе (иначе только поиск в источнике)</label>
+      <label class="cb"><input id="findCase" type="checkbox" /> учитывать регистр</label>
+      <label class="cb"><input id="findRegex" type="checkbox" /> RegEx</label>
+      <span id="findCount" class="mono"></span>
+    </div>
+  </div>
+
+  <div id="previewDlg" class="modal hidden">
+    <div class="modal-box" style="width:720px;max-height:86vh">
+      <h2>Предпросмотр документа (источник)</h2>
+      <div id="previewBody" style="max-height:64vh;overflow-y:auto;border:1px solid var(--border);border-radius:8px;padding:14px;background:var(--bg);font-size:13px;line-height:1.6"></div>
+      <div class="modal-actions"><button id="previewClose">Закрыть</button></div>
+    </div>
+  </div>
+
+  <div id="tmMaintDlg" class="modal hidden">
+    <div class="modal-box" style="width:640px">
+      <h2>Обслуживание ТМ</h2>
+      <div class="fd-row">
+        <input id="maintQuery" type="text" placeholder="поиск по источнику/переводу…" />
+        <button id="maintSearch">Найти</button>
+        <button id="maintDedupe" title="Удалить дубликаты (источник+перевод)">Дедупликация</button>
+      </div>
+      <div id="maintInfo" class="mono"></div>
+      <div id="maintList" style="max-height:360px;overflow-y:auto"></div>
+      <div class="modal-actions">
+        <button id="maintExport">Экспорт в TMX…</button>
+        <button id="maintClose">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="settingsDlg" class="modal hidden">
+    <div class="modal-box">
+      <h2>Параметры</h2>
+      <fieldset>
+        <legend>Машинный перевод (MT)</legend>
+        <label>Провайдер<br/><select id="setMtProvider" style="width:100%">
+          <option value="openai">OpenAI-совместимый (endpoint + ключ + модель)</option>
+          <option value="deepl">DeepL (ключ api-free/api.deepl.com)</option>
+          <option value="google">Google Cloud Translation (ключ)</option>
+          <option value="ms">Microsoft Translator (ключ + регион)</option>
+        </select></label>
+        <label>Endpoint<br/><input id="setMtEndpoint" type="text" placeholder="https://…/v1/chat/completions" /></label>
+        <label>API-ключ<br/><input id="setMtKey" type="password" /></label>
+        <label>Модель<br/><input id="setMtModel" type="text" /></label>
+        <label>Регион (Microsoft)<br/><input id="setMsRegion" type="text" placeholder="global / westeurope / …" /></label>
+      </fieldset>
+      <fieldset>
+        <legend>QA-профиль</legend>
+        <label class="cb"><input id="setQaTags" type="checkbox" /> Проверять теги</label>
+        <label class="cb"><input id="setQaNumbers" type="checkbox" /> Проверять числа</label>
+        <label class="cb"><input id="setQaPunct" type="checkbox" /> Проверять пунктуацию</label>
+        <label class="cb"><input id="setQaLiteral" type="checkbox" /> Проверять дословный перевод</label>
+        <label class="cb"><input id="setQaRealtime" type="checkbox" /> Real-time QA при наборе</label>
+      </fieldset>
+      <fieldset>
+        <legend>Лимиты</legend>
+        <label>Лимит длины перевода (символов, 0 — без лимита): <input id="setMaxLen" type="number" value="0" min="0" style="width:70px" /></label>
+      </fieldset>
+      <fieldset>
+        <legend>Орфография</legend>
+        <label class="cb"><input id="setSpell" type="checkbox" /> Проверять орфографию (QA-панель)</label>
+        <label class="cb"><input id="setSpellUpper" type="checkbox" /> Пропускать слова ПРОПИСНЫМИ БУКВАМИ</label>
+        <label class="cb"><input id="setSpellUrls" type="checkbox" /> Пропускать слова и URL-адреса</label>
+        <label class="cb"><input id="setSpellDigits" type="checkbox" /> Пропускать слова с цифрами</label>
+        <label>Словарь Hunspell (.dic) или список слов (.txt)<br/>
+          <input id="setDictPath" type="text" placeholder="…\ru_RU.dic" style="width:85%" />
+          <button id="btnBrowseDict" title="Выбрать словарь">…</button></label>
+        <div class="fd-row">
+          <button id="btnDictLibre" title="Найти словари установленного LibreOffice">Найти LibreOffice</button>
+          <button id="btnDictRu" title="Скачать ru_RU.dic из репозитория LibreOffice (BSD)">Скачать ru_RU</button>
+          <button id="btnDictEn" title="Скачать en_US.dic из репозитория LibreOffice (MIT/BSD)">Скачать en_US</button>
+        </div>
+        <small style="color:var(--muted)">Словари: extensions.libreoffice.org и github.com/LibreOffice/dictionaries (BSD/MIT). Найденные и скачанные словари подставляются автоматически.</small>
+      </fieldset>
+      <fieldset>
+        <legend>Предперевод</legend>
+        <label>Минимальный процент совпадения ТМ: <input id="setPretransMin" type="number" value="70" min="0" max="100" style="width:60px" />%</label>
+      </fieldset>
+      <fieldset>
+        <legend>Автопропускание</legend>
+        <label class="cb"><input id="setPropagate" type="checkbox" /> Разрешать автоматическое распространение перевода</label>
+        <label>Минимальный процент совпадения: <input id="setPropMin" type="number" value="100" min="50" max="100" style="width:60px" />% (100 — точные совпадения источников)</label>
+        <label class="cb"><input id="setPropConfirm" type="checkbox" /> Подтверждать (статус «Переведено») после распространения</label>
+      </fieldset>
+      <fieldset>
+        <legend>Автоматизация</legend>
+        <label class="cb"><input id="setAutoSearch" type="checkbox" /> Искать совпадения при смене активного сегмента</label>
+        <label class="cb"><input id="setAutoFill" type="checkbox" /> Подставлять наиболее точное совпадение в перевод (100%)</label>
+        <label class="cb"><input id="setAutoStatus" type="checkbox" /> Менять статус на «Переведено» при подстановке</label>
+        <label class="cb"><input id="setQaConfirm" type="checkbox" /> Проверять QA при подтверждении сегмента (Ctrl+Enter)</label>
+        <label>Дополнительные ТМ (по одной в строке, первая — приоритетная)<br/>
+          <textarea id="setTmExtra" rows="2" style="width:100%"></textarea></label>
+      </fieldset>
+      <div class="modal-actions">
+        <button id="setOk">OK</button>
+        <button id="setCancel">Отмена</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

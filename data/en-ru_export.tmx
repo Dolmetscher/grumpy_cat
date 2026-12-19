@@ -1,0 +1,4525 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tmx version="1.4"><header creationtool="cat-rust" creationtoolversion="0.1.0" segtype="sentence" o-tmf="cat-rust" adminlang="en-US" srclang="en-US" datatype="plaintext"></header>
+<body>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>INVOICE#BOMIG2024/57</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ № BOMIG2024/57</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BOMIGORS DOO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>БОМИГОРС ДОО (BOMIGORS DOO)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Address: NOVI SAD, ZADRUZNA 30</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Адрес: НОВЫЙ САД, ЗАДРУЖНА, 30</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Tel: +381640405439</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Тел.: +381640405439</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 03.10.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 03.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>TO: ITAKA TRANS LOGISTICS LLC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПОЛУЧАТЕЛЬ: ООО «ИТАКА ТРАНС ЛОГИСТИКА»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Address: Leningradski region, Tosnenski district, village Annolovo, 2nd Vertical proyezd, dom 9 kor 1, office 6-16</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Адрес: Ленинградская область, Тосненский район, деревня Аннолово, 2-й Вертикальный проезд, дом 9 кор 1, офис 6-16</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Country: Russia</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Страна: Россия</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Correspondent bank for RUB: БАНК ГПБ (АО) Г МОСКВА</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Банк-корреспондент для оплаты в рублях: БАНК ГПБ (АО) Г МОСКВА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BIK:044525823</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>БИК: 044525823</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Account (RUB): 30111810200000005151</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Счет (руб.): 30111810200000005151</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Correspondent account: 30101810200000000823</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Корр. счет: 30101810200000000823</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Country: Serbia</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Страна: Сербия</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Beneficiary bank:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Банк получателя:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ALTA BANK AD BEOGRAD, SERBIA</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>«АЛЬТА БАНК АД» (ALTA BANK AD) БЕЛГРАД, СЕРБИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Address of bank: 11070 Beograd, Bulevar Zorana Dindica 121</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Адрес банка: 11070 Белград, Бульвар Зорана Джинджича 121</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SWIFT(BIC) JMBNRSBG</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>SWIFT(BIC) JMBNRSBG</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>IBAN(RUB):RS35190007010006801810</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>IBAN (руб.): RS35190007010006801810</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Payment services were provided in full on October 03, 2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Платежные услуги были оказаны в полном объеме 03 октября 2024 г.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Code</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Код</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Descriptions</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Описание</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Quantity</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Количество</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Price RUB per Unit</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Цена в руб. за единицу</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Total (RUB)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Итого, руб.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LBGU2616327</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>LBGU2616327</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Freight forwarding services Door IT-Parona – Lo ST.Petersburg</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>транспортно-экспедиционное обслуживание «от двери» ИТ - Парона - ЛО Санкт-Петербург</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>535298,4</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>535298,4</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>TOTAL</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ИТОГО</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>/печать/</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>/печать/</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DOO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>DOO</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BOMIGORS</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>BOMIGORS</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NOVI SAD</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>НОВЫЙ САД</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>/подпись/</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>/подпись/</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BIK: 044525823</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>БИК: 044525823</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Freight forwarding services Door IT-Parona - Lo ST.Petersburg</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>транспортно-экспедиционное обслуживание ИТ - Парона - ЛО Санкт-Петербург</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 15.10.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 15.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Total</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Итого</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(RUB)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(руб.)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 30.10.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 30.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Account (RUB):30111810200000005151</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Счет (руб.): 30111810200000005151</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>lNVOICE#BOMIG2024/65</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ № BOMIG2024/65</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 07.11.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 07.11.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Freight forwarding services Door IT-Parona - Lo ST.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>транспортно-экспедиционное обслуживание «от двери» ИТ - Парона - ЛО-Санкт</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Freight forwarding services Door IT-Parona - Lo ST.Petersburg</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>транспортно-экспедиционное обслуживание «от двери» ИТ - Парона - ЛО Санкт-Петербург</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Petersburg</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Петербург</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Peters burg</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Петербург</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 14.11.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 14.11.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Price RUB per</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Цена в руб. за</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Unit</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ед.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 20.11.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 20.11.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SWIFT(BIC)JMBNRSBG</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>SWIFT(BIC)JMBNRSBG</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SWIFT(BIC)JMBNRSBG</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>SWIFT(BIC) JMBNRSBG</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 18.12.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 18.12.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SALES INVOICE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ-ФАКТУРА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LUBIAO CONTAINER</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЛУБЯО КОНТЕЙНЕР (LUBIAO CONTAINER)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LUBIAO CONTAINER LIMITED</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЛУБЯО КОНТЕЙНЕР ЛИМИТЕД (LUBIAO CONTAINER LIMITED)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>#1318-19 Hollywood Plaza, 610, Nathan Road</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№ 1318-19 Холливуд Плаза, 610, Нейтан Роуд</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Mongkok, Kowloon, Hong Kong</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Монгкок, Коулун, Гонконг</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Invoice Number</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Счет-фактура №</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Invoice Date</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Дата выставления счета</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>30/0ct/2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>30 октября 2024 г.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Seller</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Продавец</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Buyer</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Покупатель</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ITAKA TRANS LOGISTIKA LLC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ООО «ИТАКА ТРАНС ЛОГИСТИКА»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>2-I VERTIKALNYI PROEZD, 9/1, OFFICE 6,16,</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>2-Й ВЕРТИКАЛЬНЫЙ ПРОЕЗД, ДОМ 9, К. 1, ОФИС 6-16</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>187046, ANNOLOVO D, RUSSIAN FEDERATION</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>187046, Д. АННОЛОВО, РОССИЙСКАЯ ФЕДЕРАЦИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Detailed Sales Information</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Подробная информация о продажах</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SN</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№ п/п</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Product</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Продукт</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Location</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Местонахождение</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Description</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Описание</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Unit Price</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Цена за единицу</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Qty</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Кол-во</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Tax</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Налог</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Service</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Услуга</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CHN</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>CHN</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Freight forwarding services China, Qingdao port - Russia, Vladivostok port</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Транспортно-экспедиционные услуги Китай, порт Циндао - Россия, порт Владивосток</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BBRU0007264, EXFU6608699, LBGU2614052,</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>BBRU0007264, EXFU6608699, LBGU2614052,</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LBGU2614113, BBRU0007304</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>LBGU2614113, BBRU0007304</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Total Sales (USD):</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Общий объем продаж (долл. США):</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Total Tax (USD):</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Общая сумма налога (долл. США):</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Grand Total (USD):</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Общий итог (долл. США):</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Please send or deposit payment via wire transfer and I or bank deposit</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Просим вас отправить или внести оплату банковским переводом иIили банковским депозитом</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Payment: within 30 days from the date of invoice</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оплата: в течение 30 дней с момента выставления счета</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Transportation services have been provided in full</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Транспортные услуги были предоставлены в полном объеме</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>To ensure proper credit, please reference invoice number on all remittances and remit to: ACCOUNT NAME: LUBIAO CONTAINER LIMITED</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Для обеспечения надлежащего зачисления средств, пожалуйста, указывайте номер счета во всех платежных документах и перечисляйте их по адресу: НАЗВАНИЕ СЧЕТА: LUBIAO CONTAINER LIMITED</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ACCOUNT NO.: 574-1-201134-1</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>НОМЕР СЧЕТА: 574-1-201134-1</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SWIFT CODE: SCBLHKHHXXX</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>КОД SWIFT: SCBLHKHHXXX</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BANK NAME: Standard Chartered Bank (Hong Kong) Limited</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>НАЗВАНИЕ БАНКА: Standard Chartered Bank (Hong Kong) Limited</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BANK ADDRESS: 68 Nathan Road Branch, Golden Crown Court, 66-70 Nathan Rd, Kowloon, Hong Kong</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>АДРЕС БАНКА: 68 филиал Нейтан Роуд, Голден Краун Корт, 66-70 Нейтан Роуд, Коулун, Гонконг</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>/штамп/</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>/штамп/</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>For and on behalf of Lubia Container Limited</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>От имени и по поручению компании Lubiao Container Limited</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Authorized Signature(s)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Подпись(-и) уполномоченного(-ых) лица (лиц):</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Freight forwarding services China, Qingdao port-Russia, Vladivostok port</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Транспортно-экспедиционные услуги Китай, порт Циндао - Россия, порт Владивосток</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Freight forwarding services China, Rizhao port - Russia, Vrangel port</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Транспортно-экспедиционные услуги Китай, порт Рижао - Россия, порт Врангель</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>MAKSINN KURUMSAL HIZMETLER TIC.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>МАКСИНН КУРУМСАЛ ХИЗМЕТЛЕР ТИДЖ.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LTD.STI</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЛТД. ШТИ (MAKSINN KURUMSAL HIZMETLER TIG. LTD. STI)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>INVOICE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ-ФАКТУРА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>113. CAD 1730 SOKAK.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>113. КАД 1730 СОКАК.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NO:10</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№ 10</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ISPARTA/TURKEY</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ИСПАРТА/ТУРЦИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>INVOICE NO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ-ФАКТУРА №</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>+90 246 232 35 36</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>+90 246 232 35 36</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>23.10.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>23.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BILL TO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПЛАТЕЛЬЩИК</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Itaka Trans Logistika Co. Ltd</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ООО «Итака Транс Логистика»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Address: 187046, Russia, Leningradskaya Obl, Tosnenskiy r-n, d Annolovo, pr-d 2-Y</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Адрес: 187046, Россия, Ленинградская область, Тосненский р-н, д. Аннолово, пр-д 2-й</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Vertikalnyy, d 9, k.1, office 6, 16</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Вертикальный, д. 9, к. 1, офис 6, 16</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DESCRIPTION</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОПИСАНИЕ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>QUANTITY</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>КОЛИЧЕСТВО</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>UNIT PRICE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЦЕНА ЗА ЕДИНИЦУ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>AMOUNT</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СУММА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Fee for warehouse storage at Ambarli port (Istanbul, Turkiye)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Плата за складское хранение в порту Амбарли (Стамбул, Турция)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>559 316,19 RUB</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>559 316,19 руб.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PAYMENT DETAILS:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПЛАТЕЖНЫЕ РЕКВИЗИТЫ:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>IN ADVANCE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПРЕДОПЛАТА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>TOTAL PACKING:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ИТОГО В УКАПКОВКЕ:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>20 CONTAINERS STORAGE IN ISTANBUL (TCSU1012653, BBRU0007304, LBGU2614751, LBGU2614134, LBGU2613945, LBGU2613950, TCSU1013346, LBGU2614094, LBGU2512220, LBGU2512195, LBGU1601024, BBRU0006798, BBRU0006782, LBGU1603623, BBRU0006761, BBRU0006777, BBRU0006566, BBRU0006740, BBRU0006756, BBRU0006720)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>20 КОНТЕЙНЕРОВ ДЛЯ ХРАНЕНИЯ В СТАМБУЛЕ (TCSU1012653, BBRU0007304, LBGU2614751, LBGU2614134, LBGU2613945, LBGU2613950, TCSU1013346, LBGU2614094, LBGU2512220, LBGU2512195, LBGU1601024, BBRU0006798, BBRU0006782, LBGU1603623, BBRU0006761, BBRU0006777, BBRU0006566, BBRU0006740, BBRU0006756, BBRU0006720)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Maxinn&apos;s INN/KPP:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ИНН/КПП Maxinn:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>9909695719 / 771387001</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>9909695719 / 771387001</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BIC CODE:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>БИК:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>0445 25 699</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>0445 25 699</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ACCOUNT:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>40807 810 5 0000 0000175 (RUR)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>40807 810 5 0000 0000175 (РУБ)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BANK DETAILS:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>БАНКОВСКИЕ РЕКВИЗИТЫ:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ООО «ПроКоммерцБанк»</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ООО «ПроКоммерцБанк»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CORR.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>КОРР.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ACC.:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>30101 810 1 4525 0000 699 в ГУ Банка России по ЦФО</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>30101 810 1 4525 0000 699 в ГУ Банка России по ЦФО</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LTD. STI.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЛТД. ШТИ. (MAKSINN KURUMSAL HIZMETLER TIC. LTD. STI.)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Pirimehmet (неразборчиво) Sok.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Пиримехмет (неразборчиво) Сок.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>No. 10</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№ 10</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(неразборчиво) TURKEY</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(неразборчиво) ТУРЦИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Maksinn Kurumsal Hizmetter Tic.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Максинн Курумсал Хизметлер Тик.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Ltd. Sti. 113.Cadde 1730 Sokak No.10 ISPARTA / TURKEY  www.maxinn.com.tr</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Лтд. Шти., Кадде 1730 Сокак № 10, ИСПАРТА/ТУРЦИЯ   www.maxinn.com.tr</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PANNONIAN</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>«ПАННОНИАН</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Bio Energy</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Био Энерджи» (PANNONIAN Bio Energy)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PANNONIAN BIO ENERGY DOO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>«ПАННОНИАН БИО ЭНЕРДЖИ» ДОО (PANNONIAN BIO ENERGY DOO)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SIME RACICA 37, 26213 CREPAJA, KOVACICA, SERBIATel. +381 66 306630</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СИМЕ РАЧИЦА 37, 26213 КРЕПАЯ, КОВАЧИЦА, СЕРБИЯТел. +381 66 306630</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Registration number: 21667889</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Регистрационный номер: 21667889</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Tax number (PIB): 112408530</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Налоговый номер (PIB): 112408530</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>COMMERCIAL INVOICE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ-ФАКТУРА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BUYER:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПОКУПАТЕЛЬ:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>INVOICE NO: ITAKA/420853/3</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№ СЧЕТА: ITAKA/420853/3</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ITAKA TRANS LOGISTIKA</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>«ИТАКА ТРАНС ЛОГИСТИКА»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 16.10.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 16.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>187046, LENINGRADSKAYA OBLAST, TOSNENSKIJ RAJON, DEREVNYA ANNOLOVO, 2 VERTIKAL’NYJ PROEZD, 9, KORPUS 1, OFIS 6 I 16.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>187046, ЛЕНИНГРАДСКАЯ ОБЛАСТЬ, ТОСНЕНСКИЙ РАЙОН, ДЕРЕВНЯ АННОЛОВО, 2 ВЕРТИКАЛЬНЫЙ ПРОЕЗД, 9, КОРПУС 1, ОФ. 6 I 16.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Price RUB per unit</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Цена в руб. за единицу</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Total Amount (RUB)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Итого (руб.)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Transport and forwarding services</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Транспортно-экспедиционное обслуживание</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Cargo: Turpentine Oil</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Груз: терпентинное масло</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Mundra - port Nhava Sheva</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Мундра - Порт Нава Шева</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Terms of payment 100 % balance payment 7 days</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Условия оплаты 100% оплата на счет организации в течение 7 дней</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ADRIATIC BANK A.D. BEOGRAD</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>АДРИАТИК БАНК А.Д. (ADRIATIC BANK A.D.), БЕЛГРАД</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ADDRESS OF BANK: DALMATINSKA 22,11000</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>АДРЕС БАНКА: ДАЛМАТИНСКА 22, 11000</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SWIFT: LIKIRSBG</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>SWIFT: LIKIRSBG</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>IBAN (RUB): RS35145007010003888791</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>IBAN (РУБ.): RS35145007010003888791</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ACCOUNT (RUB): 30111810400000003360</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Счет (РУБ.): 30111810400000003360</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CORRESPONDENT BANK FOR RUB: IBA-MOSCOW LLC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>БАНК-КОРРЕСПОНДЕНТ ДЛЯ ОПЛАТЫ В РУБ.: ООО «ИБА-МОСКВА»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SWIFT: IBAZRUMM</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>SWIFT: IBAZRUMM</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CORRESPONDENT BANK ACCOUNT NO.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№ СЧЕТА В БАНКЕ-КОРРЕСПОНДЕНТЕ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>56D://RU04452550230101810000000000502</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>56D://RU04452550230101810000000000502</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PANNONIAN BIO ENERGY doo</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>«ПАННОНИАН БИО ЭНЕРДЖИ» ДОО (PANNONIAN BIO ENERGY DOO)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CREPAJA</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>КРЕПАЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Tanja Petrov /подпись/</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Таня Петров /Подпись/</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>director</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Директор</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>INVOICE NO: ITAKA/421893</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№ СЧЕТА: ITAKA/421893</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>DATE: 18.10.2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДАТА: 18.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Аренда танк-контейнера с 05.09. по 04.10.2024 по маршруту Rotterdam - Milano - Parona - Rotterdam - Saint-Petersburg</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Аренда танк-контейнера с 05.09. по 04.10.2024 по маршруту Роттердам - Милан - Парона - Роттердам - Санкт-Петербург</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Terms of payment Please proceed with the payment within 7 calendar days.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Условия оплаты Пожалуйста, произведите оплату в течение 7 календарных дней.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Please use the CB RF exchange rate on the date of payment.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Пожалуйста, используйте курс ЦБ РФ на дату оплаты.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Itaka Trans Logistics LLC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ООО «Итака Транс Логистика»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>attn.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Получатель:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Ms. Evgeniya Verkhovod</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Г-жа Евгения Верховод</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>2nd Vertical passage, 9, office 6-16</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>2-й Вертикальный проезд, 9, офис 6-16</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>187046 Leningrad region, village Annolovo</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>187046, Ленинградская область, деревня Аннолово</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Russian Federation</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Российская Федерация</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>RTMO Logistics B.V.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>РТМО Лоджистикс Б.В. (RTMO Logistics B.V.)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Goede Verwachtinghof 27</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Гоеде Фервахтингхоф 27,</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>3192 XZ Hoogvliet • Rotterdam</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>3192 XZ Хогвлит • Роттердам</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>info@rtmologistics.nl</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>info@rtmologistics.nl</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>www.rtmologistics.nl</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>www.rtmologistics.nl</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Date:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Дата:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>28-08-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>28.08.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Invoice number.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Номер счета:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Our reference:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Наш исх. номер:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Amount</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Сумма</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>VAT</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>НДС</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EXFU0526339, shunting TCS Botlek - RSC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>EXFU0526339, вывоз контейнеров из TCS Botlek - RSC</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>€</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>€</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>0%</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>0%</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Total excl VAT</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Итого без НДС</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Total amount</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Общая сумма</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Goede Verwachtinghof 27, 3192 XZ Hoogvliet</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Гоеде Фервахтингхоф 27, 3192 XZ Хогвлит</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>tel.+31626961222</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>тел.+31626961222</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Internet: www.rtmologistics.nl</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Интернет: www.rtmologistics.nl</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>E-mail:info@rtmologistics.nl</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Эл.почта: info@rtmologistics.nl</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Due and payable in 5 days from date of invoice.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Подлежит оплате в течение 5 дней с момента выставления счета.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Complaints within 3 days.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Срок подачи жалоб: в течение 3 дней.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Payment to RTMO Logistics B.V.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Получатель платежа: RTMO Logistics B.V.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Bank/Banken ABN-Amro, Rotterdam</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Банк: ABN-Amro, Роттердам</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>IBAN nr.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>IBAN №</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NL11ABNA0529361663 - EUR</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>NL11ABNA0529361663 - ЕВРО</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NL11ABNA0246560797 - USD</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>NL11ABNA0246560797 - ДОЛЛ. США</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SWIFT BIC: ABNANL2A</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Код SWIFT-BIC: ABNANL2A</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Chambre of Commerce nr: 64452692</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Номер в Торговой палате: 64452692</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>VAT nr: NL855676395B01</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Идентификационный номер плательщика НДС: NL855676395B01</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>07-11-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>07.11.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Invoice number:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Номер счета:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Unit price</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Цена за единицу</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Freight forwarding service Door IT-Parona - Lo St.Petersburg</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Транспортно-экспедиционное обслуживание «от двери» ИТ - Парона - ЛО Санкт-Петербург</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>extra</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Дополнительные</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EXPORT CUSTOMS FORMALITIES</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЭКСПОРТНЫЕ ТАМОЖЕННЫЕ СБОРЫ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ADDITIONAL COST FOR RENT OF HANDRAIL</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДОПОЛНИТЕЛЬНАЯ ПЛАТА ЗА АРЕНДУ ПЕРИЛ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>. 145,00</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>145,00</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>storage</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>хранение</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>COST FOR STORAGE EMPTY IN ITALY</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СТОИМОСТЬ ХРАНЕНИЯ В ПУСТОМ СОСТОЯНИИ В ИТАЛИИ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>COST FOR EXTRA STORAGE AT RST</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СТОИМОСТЬ ДОПОЛНИТЕЛЬНОГО ХРАНЕНИЯ В RST</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Stamp duty paid online</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Гербовый сбор, уплаченный онлайн</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>FEE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>КОМИССИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>agent fee</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>агентский сбор</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>26-08-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>26.08.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>09-10-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>09.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>shunting RST terminal - RSC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Вывоз контейнеров из терминала RST - RSC</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>04-10-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>04.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>handling&apos;s IN</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>погрузочно-разгрузочные работы на ВХОДЕ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>storage at TCS depot 25/09 till 30/09</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>хранение в депо TCS с 25/09 по 30/09</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>handling&apos;s IN/OUT</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>погрузочно-разгрузочные работы на ВХОДЕ/ВЫХОДЕ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>18-10-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>18.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Invoice number</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Счет-фактура №</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>23-10-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>23.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>shunting TCS Botlek - RSC Rotterdam</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>вывоз контейнеров из TCS Botlek - RSC, Роттердам</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ADDITIONAL COST FOR EXIRA STORAGE NVM 01/04/2024 - 08/04/2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДОПОЛНИТЕЛЬНАЯ ПЛАТА ЗА ДОПОЛНИТЕЛЬНОЕ ХРАНЕНИЕ NVM 01/04/2024 - 08/04/2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ADDITIONAL COST FOR MOVEMENT CNTR FOR INSPECTION NVM</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДОПОЛНИТЕЛЬНЫЕ РАСХОДЫ НА ПЕРЕМЕЩЕНИЕ КОНТЕЙНЕРОВ ДЛЯ ОСМОТРА NVM</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>25-09-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>25.09.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LBGU2616332, shunting RST-TCS Botlek</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>LBGU2616332, вывоз контейнеров из RST-TCS Botlek</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>24-09-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>24.09.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>shunting TCS Botlek - RSC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>вывоз контейнеров из TCS Botlek - RSC</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>17-09-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>17.09.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>16-09-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>16.09.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EXFU0819837, shunting RST- RSC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>EXFU0819837, Вывоз контейнеров из RST - RSC</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>10-09-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>10.09.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>shunting TSP Pemis - RSC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Вывоз контейнеров TSP Pemis - RSC</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>02-10-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>02.10.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GST INVOICE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЧЕТ-ФАКТУРА GST</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EXODUS CHEMTANK PRIVATE LIMITED</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>«ЭКСОДУС ЧЕМТАНК ПРАЙВАТ ЛИМИТЕД» (EXODUS CHEMTANK PRIVATE LIMITED)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>30, MADHUBAN, GROUND FLOOR, NEAR DAHISAR TELEPHONE EXCHANGE, DAHISAR (EAST) MUMBAI, INDIA, 400068</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>30, МАДХУБАН, ПЕРВЫЙ ЭТАЖ, РЯДОМ С ТЕЛЕФОННОЙ СТАНЦИЕЙ ДАХИСАР, ДАХИСАР (ВОСТОК) МУМБАИ, ИНДИЯ, 400068</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Tel: 91 22 6455 7500 FAX: 91 22 2848 3234</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Тел.: 91 22 6455 7500 Факс: 91 22 2848 3234</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Email: lnfo@exodusIndia.net</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Эл. почта: lnfo@exodusIndia.net</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Website: www.exodusIndia.net</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Сайт: www.exodusIndia.net</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GSTIN:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>GSTIN (идентификационный номер плательщика налога на товары и услуги в Индии):</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PAN:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>PAN (номер личного счета):</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CIN:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>CIN:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>02-12-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>02.12.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Invoice No,</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Счет-фактура №</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EXE/2024/0212/2</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>EXE/2024/0212/2</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Place of Supply:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Место поставки:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>OVERSEAS CUSTOMER</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЗАРУБЕЖНЫЙ КЛИЕНТ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Job No.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Номер заказ-наряда:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EXE/0739/1224</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>EXE/0739/1224</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Place of Delivery:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Пункт доставки:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Name &amp; Address of the Customer</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Имя/название и адрес клиента</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Shipment Details</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Подробная информация о грузе</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ITAKA TRANS LOGISTICS LLC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ООО «ИТАКА ТРАНС ЛОГИСТИКА»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BL:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Коносамент №:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>2-1 VERTIKALNYI PROEZD, 9-1-6 187046,</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>2-Й ВЕРТИКАЛЬНЫЙ ПРОЕЗД, 9-1-6 187046,</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>POL:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Место загрузки:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SAINT PETERSBURG</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>САНКТ-ПЕТЕРБУРГ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ANNOLOVO D, RUSSIAN FEDERATION</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Д. АННОЛОВО, РОССИЙСКАЯ ФЕДЕРАЦИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>POD:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Место доставки:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NHAVA SHEVA</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>НАВА-ШЕВА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Vessel/Voyage:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Судно/рейс:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>TB FENGZE/34STPIND</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>TB FENGZE/34STPIND</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>No of Packages:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Кол-во упаковок:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>7*20 ISO TANK</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>7*20 ISO-КОНТЕЙНЕРОВ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Product:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Продукт:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Turpentine (UN #1299; Class 3)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Скипидар (UN №1299; Класс 3)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Tank No.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Резервуар №</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BBRU 0007475, LBGU 2616369, LBGU 2616374, LBGU 2616501,</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>BBRU 0007475, LBGU 2616369, LBGU 2616374, LBGU 2616501,</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Shipping Terms:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Условия доставки:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Pier to Pier</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>От пирса до пирса</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LBGU 26165S9, LBGU 2617278, LBGU 2617339</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>LBGU 26165S9, LBGU 2617278, LBGU 2617339</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Ex. Rate:</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Обменный курс:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>S.No</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>№ п/п</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Description of Services</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Описание услуг</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SAC Code</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>SAC-код</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>No of Tanks</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Кол-во резервуаров</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Rate</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Тариф</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Value</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Стоимость</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CGST</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>CGST (центральный налог на товары и услуги)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SGST</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>SGST (государственный налог на товары и услуги)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>IGST</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>IGST (комбинированный налог на товары и услуги)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Rata</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Ставка</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Cleaning Cost</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Стоимость очистки</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Import Agency</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Агентские услуги по импорту</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Cleaning Certificate</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Сертификат очистки</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LOLO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Погрузка-разгрузка</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PTFE Manlid Gasket</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Прокладка крышки смотрового люка из ПТФЭ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>1,77,695.00</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>177 695,00</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(INR: ONE LAC SEVENTY SEVEN THOUSAND SIX HUNDRED AND NINETY FIVE ONLY)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(В ИНДИЙСКИХ РУПИЯХ: ОДИН ЛАКХ СЕМЬДЕСЯТ СЕМЬ ТЫСЯЧ ШЕСТЬСОТ ДЕВЯНОСТО ПЯТЬ РУПИЙ)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>For Exodus Chemtank Pvt. Ltd.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Для «Эксодус Чемтанк Пвт. Лтд.» (Exodus Chemtank Pvt. Ltd.)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>неразборчиво</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>неразборчиво</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Authorised Signatory</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Подпись уполномоченного лица</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Bank Details</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Банковские реквизиты</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>IDFC FIRST BANK</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>IDFC FIRST BANK</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EEFC A/C # 10177419957 (EURO)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>EEFC Счет № 10177419957 (ЕВРО)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>MUMBAI - ZAVERI BAZAR BRANCH</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>МУМБАИ - ФИЛИАЛ ЗАВЕРИ БАЗАР</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EFC A/C # 10177621852 (USD)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>EFC Счет № 10177621852 (ДОЛЛ. США)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CURRENT ACCOUNT: 10177485433 (INR)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>РАСЧЕТНЫЙ СЧЕТ: 10177485433 (ИНД. РУПИИ)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>IFSC Code: IDFB0040191</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Код IFSC: IDFB0040191</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Terms &amp; Conditions</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Условия</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SWIFT Code: IDFBINBBMUM</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>SWIFT-код: IDFBINBBMUM</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>1) Payment Should be Immediate or as otherwise specifically agreed</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>1) Оплата должна быть произведена немедленно или в соответствии с иными особыми договоренностями</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>2) Payment Should be made by DD/PO/Cheque/TT in favour of &quot;Exodus Chamtank Pvt Ltd&quot;.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>2) Оплата должна быть произведена посредством тратты на предъявителя/ордера на оплату/чека/телеграфного перевода в пользу компании «Exodus Chamtank Pvt Ltd».</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>If cheque Is dishonoured for any reason whatsoever, the customer shall make the payment Immediately allon with bank charges</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Если чек отклоняется по любой причине, клиент должен немедленно произвести платеж вместе с банковской комиссией.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>3) If Invoice is not paid within payment terms, an Interest @ 18%p.a. will be charged from date of invoice</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>3) Если счет не оплачивается в течение срока оплаты, с даты выставления счета будет взиматься процент в размере 18% годовых</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>4) Subject to Mumbai (India) Jurisdiction</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>4) Подлежит юрисдикции Мумбаи (Индия)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Website: www.exodusIndia.net</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Сайт: www.exodusIndia.net</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>07-12-2024</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>07.12.2024</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Invoice No.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Счет-фактура №</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Nhava Sheva, India</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Нава Шева, Индия</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Shanghai, China</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Шанхай, Китай</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>05X20&apos; Empty Clean Tanks</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>05X20&apos; пустых чистых резервуаров</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>LBGU 261727-8, LBGU 261636-9, LBGU 261650-1, LBGU 261733-9, BBRU 000747-5</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>LBGU 261727-8, LBGU 261636-9, LBGU 261650-1, LBGU 261733-9, BBRU 000747-5</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Reposition Charges</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Плата за перестановку</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Pier Nhava Sheva to Pier Shanghai</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Пирс Нава Шева – Пирс Шанхай</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Export Agency</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Агентские услуги по экспорту</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Storage Charges</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Плата за хранение</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>02X20&apos; tanks - from 12-11-2024 to 10-12-2024 × 23 days</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>02X20&apos; резервуаров = с 12.11.2024 по 10.12.2024 = 23 дня</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>03X20&apos; tanks = from 13-11-2024 to 10-12-2024 = 28 days</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>03X20&apos; резервуаров = с 13.11.2024 по 10.12.2024 = 28 дней</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>02X20&apos; tanks = from 13-11-2024 to 02-12-2024 = 20 days</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>02X20&apos; резервуаров = с 12.11.2024 по 10.12.2024 = 23 дня</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>3,89,594.00</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>389 594,00</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(INR : THREE LAKHS EIGHTY NINE THOUSAND FIVE HUNDRED &amp; NINTY FOUR RUPEES ONLY)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(В ИНДИЙСКИХ РУПИЯХ: ТРИ ЛАКХА ВОСЕМЬДЕСЯТ ДЕВЯТЬ ТЫСЯЧ ПЯТЬСОТ ДЕВЯНОСТО ЧЕТЫРЕ РУПИИ)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EEFC A/C# 10177419957 (EURO)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>EEFC Счет № 10177419957 (ЕВРО)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>MUMBAI-ZAVERI BAZAR BRANCH</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>МУМБАИ - ФИЛИАЛ ЗАВЕРИ БАЗАР</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>If cheque Is dishonoured for any reason whatsoever, the customer shall make the payment</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Если чек отклоняется по любой причине, клиент должен немедленно</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Immediately allon with bank charges</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>произвести платеж вместе с банковской комиссией.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>24V voltage system, lithium AC platform, superior performance</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Система напряжения 24 В, литиевая платформа переменного тока, превосходная производительность</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>12.5km/h</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>12,5 км/ч</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>No-load running speed (2.5t)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Скорость движения без нагрузки (2,5т)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Full load running speed (2.5t)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Скорость движения с полной нагрузкой (2,5т)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>55mm/s</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>55 мм/с</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>No-load lifting speed (2.5t)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Скорость подъёма без нагрузки (2,5т)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Full load Lifting speed(2.5t)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Скорость подъёма с полной нагрузкой (2,5т)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>No-load</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Без нагрузки</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>climbing</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Подъем</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>gradient</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Уклон</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>2.5t 25%</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>2,5т 25%</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Full-load</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Полная нагрузка</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>2.5t 8%</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>2,5т 8%</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Controller assembly</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Контроллер в сборе</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ZAPI drive + EPS AC steering + lifting three-in-one controller, maximum drive current 320A, super power; dual-core controller, in line with the latest EU safety requirements;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Привод ZAPI + рулевое управление с переменным током EPS + контроллер подъема &quot;три в одном&quot;, максимальный ток привода 320A, супер мощность; двухъядерный контроллер, соответствующий последним требованиям безопасности ЕС;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Equipped with ZAPI dual CPU controller in line with the latest EU standards, the control accuracy is higher</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оборудован контроллером ZAPI с двумя ЦПУ, соответствующим последним стандартам ЕС, повышенная точность управления.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Controller</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Контроллер</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Three</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Три</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Electricity</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Электричество</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Motor</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Двигатель</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Battery</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Батарея</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The high-performance 24V</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Высокопроизводительный 24-вольтовый мощность</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>three-phase AC motor delivers exceptional</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>трёхфазный двигатель переменного тока обеспечивает исключительную</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>power for traction and steering, ensuring robust and efficient operation in demanding conditions.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>для тяги и рулевого управления, гарантируя надежную и эффективную работу в сложных условиях.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Equipped with a high-capacity lithium battery, it ensures long-range performance on a single charge, while featuring a</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оборудован высокоёмкой литий-ионной батареей, обеспечивающей длительную работу на одном заряде, а также</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>standard electric heating systemand an optional cold storage working modefor versatile operation in diverse environments.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>стандартной системой электрического обогрева и опциональным режимом работы в холодных условиях для разнообразных условий эксплуатации.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Instrument</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Приборная панель</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The instrument completely displays the working time, driving data, electric quantity, fault and other information.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Приборная панель полностью отображает время работы, данные о вождении, уровень заряда батареи, ошибки и другую информацию.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Power-on interface</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Интерфейс включения питания</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Discharge interface (vehicle stationary)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Интерфейс разряда (транспортное средство неподвижно)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Run time</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Время работы</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Braking status</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Состояние торможения</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Turtle speed mode</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Режим медленной скорости («черепаха»)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Operating speed</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Рабочая скорость</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Discharge interface (vehicle operation)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Интерфейс разряда (транспортное средство в движении)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Fault interface</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Интерфейс ошибок</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Battery level</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Уровень заряда батареи</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Operation mode (E/S switching)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Режим работы (переключение E/S)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Fault code</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Код ошибки</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Long single workshift</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Длительная работа на одном заряде</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Standard charger Fast charging</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Стандартное зарядное устройство, быстрая зарядка</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>24V</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>24В</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>100A</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>100A</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>&gt;8h</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>&gt;8 ч</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The charging port is placed on the side for convenient charging</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Зарядный порт расположен сбоку для удобной зарядки</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The battery box has the same size and can be interchanged at will</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Короб батареи имеет одинаковый размер и может быть заменён по желанию</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Battery configuration table</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Таблица конфигурации батареи:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>24V/205Ah,24V/230Ah,24V/280Ah</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>24В/205Ач, 24В/230Ач, 24В/280Ач</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SUPERIOR MAN-MACHINE COMFORTABLE RIDE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПРЕВОСХОДНЫЙ КОМФОРТ ВЗАИМОДЕЙСТВИЯ «ЧЕЛОВЕК-МАШИНА»</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Optimize ergonomics and run through the concept of &quot;human-vehicle integration&quot;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оптимизация эргономики и концепция &quot;интеграция человека и транспортного средства&quot;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Multiple detection</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Множество датчиков</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Through the switches such as pedal opening detection, standing detection and buttock protection opening detection, the working modes such as walking, high speed and vehicle protection state are automatically identified, and the whole vehicle has no walking and lifting in the vehicle protection state.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Через реле, такие как датчики открытия педали, датчики стояния и датчики открытия защиты ягодиц, автоматически определяются режимы работы, такие как пешеходная скорость, высокая скорость и состояние защиты транспортного средства, при этом транспортное средство не двигается и не поднимается в защищённом состоянии.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Multiple operating modes</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Множество режимов работы</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>There are walking (tortoise), slow speed (S) and high speed (E) working modes, which can be switched quickly with one key.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Имеются режимы пешеходной скорости («черепаха»), медленной скорости (S) и высокой скорости (E), которые можно быстро переключать одной кнопкой.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Foldable platform</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Складная платформа</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Effectively reduce driving fatigue</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Эффективно снижает утомляемость при управлении</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Foldable armguard</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Складной подлокотник</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The folding guard plate is thick, the structural strength is high, and the driver is more comfortable to rely on.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Складная защитная панель толстая, высокая структурная прочность, водителю удобнее на неё опираться.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Driver perception</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Восприятие водителя</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>When the driver leaves the pedal, the vehicle automatically enters the protection state, and the vehicle can immediately enter the high-speed operation mode when the drivers stands on the pedal, which is safe, convenient and fast to operate.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Когда водитель убирает ногу с педали, транспортное средство автоматически переходит в защищённое состояние, и транспортное средство может мгновенно перейти в режим высокой скорости, когда водитель ставит ногу на педаль, что обеспечивает безопасную, удобную и быструю работу.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CONVENIENT MAINTENANCE SAVE TIME AND EFFORT</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>УДОБНОЕ ОБСЛУЖИВАНИЕ, ЭКОНОМИЯ ВРЕМЕНИ И УСИЛИЙ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>&quot;Meticulous&quot;, &quot;Careful&quot;, &quot;attentive&quot;, Maintenance &quot;Satisfactory&quot;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>«Тщательное», «Аккуратное», «Внимательное», «Удовлетворительное» обслуживание</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The front cover can be fully opened</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Передняя крышка полностью открывается</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>After the front cover is opened, the important parts are clear at a glance, and the maintenance of the whole machine is very convenient</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>После открытия передней крышки важные части видны сразу, что делает обслуживание всего устройства очень удобным</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Modular design</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Модульный дизайн</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The handle control system, electric control assembly, hydraulic pump station, folding protective arm and folding station board are all of modular design, convenient for maintenance and replacement</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Система управления ручкой, электрический блок управления, гидравлическая насосная станция, складной защитный подлокотник и складная платформа выполнены по модульному принципу, что удобно для обслуживания и замены</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Adjust mechanism of lifting travel switch</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Механизм регулировки переключателя подъёма</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The adjustment mechanism of the lifting travel switch facilitates the adjustment of the lifting height, and the side roller adjustment mechanism of the combined roller facilitates the adjustment of the clearance of the side roller</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Механизм регулировки переключателя подъёма облегчает регулировку высоты подъёма, а механизм регулировки бокового ролика комбинированного ролика облегчает регулировку зазора бокового ролика</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Lubricated bushings and nozzle</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Смазанные втулки и сопла</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>All rotating shafts are equipped with lubricated shaft sleeves and grease nipples for easy maintenance and long service life</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Все вращающиеся валы оборудованы смазочными втулками и смазочными соплами для удобного обслуживания и долговечности</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ABUNDANT POWER OUTSTANDING  STRENGTH</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОБИЛИЕ МОЩНОСТИ, ВЫДАЮЩАЯСЯ ПРОЧНОСТЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Drive system</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Система привода</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ZF gearbox features fast driving speed, reliable quality and high driving efficiency;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Коробка передач ZF обеспечивает высокую скорость движения, надёжное качество и высокую эффективность движения;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The driving system is provided with a driving wheel load supercharging mechanism, and the driving wheel load is automatically adjusted according to different loads;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Система привода оборудована механизмом увеличения нагрузки на приводное колесо, и нагрузка на приводное колесо автоматически регулируется в зависимости от различных нагрузок;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Equipped with high-power steering motor,</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Установлен мощный рулевой двигатель</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>with strong power and good steering follow-up</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>с высокой мощностью и хорошей отзывчивостью рулевого управления</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Equipped with high-power driving motor, it has strong power, and the whole vehicle has greater climbing gradient and dynamic performance</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оборудован мощным приводным двигателем, обладает сильной мощностью, и все транспортное средство имеет больший угол подъёма и динамические характеристики</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>2.0-3.0 t</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>2,0-3,0 т</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>H Series Pallet Truck With Foldable Platform</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Гидравлическая тележка серии H с складной платформой</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CBD20/25/30-A2FLiH</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>CBD20/25/30-A2FLiH</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>FULLY VERIFIED TECHNICALLY RELIABLE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПОЛНОСТЬЮ ПРОВЕРЕНО, ТЕХНИЧЕСКИ НАДЁЖНО</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The whole vehicle structure is firm and durable, and the whole vehicle meets the requirements of environmental protection</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Конструкция всего транспортного средства прочная и долговечная, все транспортное средство соответствует требованиям экологичности</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Fatigue test</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Испытания на усталостную выносливость</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Fork bending fatigue test</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Испытание на усталостную выносливость при изгибе вил</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Fork Lifting fatigue test</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Испытание на усталостную выносливость при подъёме вил</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Rigorous vehicle operation test</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Жёсткое испытание работы транспортного средства</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Rain test of the whole machine</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Дождевое испытание всего устройства</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Running test of the whole vehicle</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Ходовое испытание всего транспортного средства</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Complete the rain test of the whole machine</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Завершение дождевого испытания всей машины</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Complete storing test under -20 ° С low temperature cold storage and in-out storage test under-30 ° С low temperature cold storage</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Завершение испытания на хранение при температуре -20°C и испытания на ввод/вывод при температуре -30°C</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Component bench test</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Испытания компонентов на стенде</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Complete the fatigue endurance test of fork lifting mechanism and frame</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Завершение испытания на усталостную выносливость механизма подъёма вил и рамы</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Joystick</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Джойстик</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Standard smart handle for comfortable operation</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Стандартная умная ручка для комфортного управления</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Side arrangement of lifting switch: conve-nient for separate operation of left and right hands</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Боковое расположение переключателя подъёма: удобно для отдельного управления левой и правой рукой</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Mid-mounted loudspeaker switch: convenient for whistling</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Центральное расположение переключателя громкоговорителя: удобно для подачи звукового сигнала</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Multiple braking functions</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Множество функций торможения</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Release the driving butterfly handle to trigger the regenerative braking of the motor</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Отпускание ручки управления движением активирует регенеративное торможение двигателя</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The vehicle will brake rapidly when the control handle is in the upper and lower braking areas</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Транспортное средство быстро тормозит, когда ручка управления находится в верхней или нижней зоне торможения</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Touching the safety reverse anti-collision switch, the vehicle brakes and runs in the reverse direction</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>При касании переключателя аварийного отключения транспортное средство тормозит и движется в обратном направлении</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Press the EMERGENCY OFF switch vehicle parking brake</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Нажатие на переключатель аварийного отключения активирует стояночный тормоз транспортного средства</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SECURITY UPGRADE INTELLIGENT AND WORRY-FREE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОБНОВЛЕНИЕ БЕЗОПАСНОСТИ: ПРОДУМАННОСТЬ И ОТСУТСТВИЕ ПОВОДОВ ДЛЯ БЕСПОКОЙСТВА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Various measures in parallel to improve vehicle security performance</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Различные меры для повышения безопасности транспортного средства</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Automatic deceleration in cornering (handle steering over 3 °)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Автоматическое замедление при повороте (управление ручкой более 3°)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Reduce the risk of rollover in bends</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Снижение риска опрокидывания на поворотах</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>High performance hydraulic unit</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Высокопроизводительный гидравлический блок</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Low noise, stable lifting and descending</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Низкий уровень шума, стабильный подъём и опускание</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Automatic parking (release the joystick)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Автоматическая парковка (отпускание джойстика)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Adapt to the working scene of ramp and flat ground, and realize automatic parking of ramp and flat ground (empty/full load).</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Адаптация к рабочим условиям на пандусе и ровной поверхности, автоматическая парковка на пандусе и ровной поверхности (без нагрузки/с полной нагрузкой).</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ZIMBABWE GENERAL CERTIFICATE OF EDUCATION AT ADVANCED LEVEL</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОБЩЕЕ СВИДЕТЕЛЬСТВО ЗИМБАБВЕ ОБ ОБРАЗОВАНИИ ПРОДВИНУТОГО УРОВНЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>This is to certify that the candidate named below sat the Zimbabwe General Certificate of Education Examination at Advanced Level and attained at least Grade E in the subject(s) named.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Настоящим удостоверяется, что нижеуказанный кандидат сдал(а) экзамен на получение Общего свидетельства Зимбабве об образовании продвинутого уровня и получил(а) как минимум оценку E по указанным предметам.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ZHOU THEMBELIHLE T</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЧЖОУ ТЕМБЕЛИЛЕ Т</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>060416/5061</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>060416/5061</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EXAMINATION OF NOVEMBER 2022</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЭКЗАМЕН НОЯБРЯ 2022 ГОДА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>VICTORIA HIGH SCHOOL</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ВЫСШАЯ ШКОЛА ВИКТОРИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE ADVANCED LEVEL</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПРОДВИНУТЫЙ УРОВЕНЬ GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>BIOLOGY</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>БИОЛОГИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>B</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>B</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(b) PASS</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(b) ЗАЧЕТ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CHEMISTRY</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ХИМИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>C</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>C</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(c) PASS</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(c) ЗАЧЕТ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PURE MATHEMATICS</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЧИСТАЯ МАТЕМАТИКА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE AO LEVEL</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>УРОВЕНЬ GCE AO</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>COMMUNICATION SKILLS</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>НАВЫКИ КОММУНИКАЦИИ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ZIMBABWE SCHOOL EXAMINATIONS COUNCIL</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ШКОЛЬНЫЙ ЭКЗАМЕНАЦИОННЫЙ СОВЕТ ЗИМБАБВЕ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(4) PASS</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(4) ЗАЧЕТ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ADVANCED LEVEL PASSES RECORDED</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЗАФИКСИРОВАННЫЕ ЗАЧЕТЫ ПРОДВИНУТОГО УРОВНЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>THREE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ТРИ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>AO LEVEL SUBSIDIARY PASSES RECORDED</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЗАФИКСИРОВАННЫЕ ВСПОМОГАТЕЛЬНЫЕ ЗАЧЕТЫ УРОВНЯ AO</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ONE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОДИН</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ORDINARY LEVEL PASSES RECORDED</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЗАФИКСИРОВАННЫЕ ЗАЧЕТЫ ОБЫЧНОГО УРОВНЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ZERO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>НОЛЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>TOTAL PASSES RECORDED</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ВСЕГО ЗАФИКСИРОВАННЫХ ЗАЧЕТОВ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>FOUR</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЧЕТЫРЕ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>/Signature/</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>/Подпись/</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Professor Edias Mwenje Chairman - ZIMSEC Board</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Профессор Эдиас Мвенье, Председатель - Совет ZIMSEC</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Doctor Lazarus Nembaware Director - ZIMSEC</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Доктор Лазарус Нембаваре, Директор - ZIMSEC</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>This is a secure document using special papers and inks.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Это защищенный документ, изготовленный с использованием специальной бумаги и красок.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Not valid without a ZIMSEC hologram.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Недействительно без голограммы ZIMSEC.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Hold to the light to verify the watermark and embedded thread can be seen through the paper.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Поднесите к свету, чтобы проверить, что водяной знак и встроенная нить видны сквозь бумагу.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>For explanation of grades see overleaf</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Объяснение оценок см. на обороте</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>A/22/0027388</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>A/22/0027388</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ANY ALTERATION, ERASURE OR TEAR RENDERS THIS CERTIFICATE INVALID</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЛЮБОЕ ИЗМЕНЕНИЕ, СТИРАНИЕ ИЛИ ПОВРЕЖДЕНИЕ ДЕЛАЕТ НАСТОЯЩИЙ СЕРТИФИКАТ НЕДЕЙСТВИТЕЛЬНЫМ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>A/GCE/ZW</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>A/GCE/ZW</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>To qualify for an Advanced Level Certificate, a Candidate must pass in at least ONE subject at GCE Advanced or Subsidiary Level.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Для получения Сертификата продвинутого уровня кандидат должен сдать как минимум ОДИН предмет на уровне GCE Advanced или Subsidiary Level.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Candidates who obtain a Subsidiary pass are considered to have attained a pass at the GCE Ordinary Level in the subject.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Считается, что кандидаты, получившие зачет по вспомогательному уровню (Subsidiary pass), сдали предмет на обычном уровне GCE (GCE Ordinary Level).</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE ADVANCED LEVEL GRADES</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОЦЕНКИ ПРОДВИНУТОГО УРОВНЯ GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The following Grades and corresponding points are awarded to Candidates who obtain passes in the GCE Advanced Level subjects.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Следующие оценки и соответствующие баллы присуждаются кандидатам, получившим зачеты по предметам продвинутого уровня GCE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Grade A is the highest pass Grade and E is the lowest pass Grade.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка A является наивысшей оценкой зачета, а E — наинизшей.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Grade F denotes that the Candidates has failed to attain a pass at the GCE Advanced Level.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка F означает, что кандидат не смог(ла) получить зачет на продвинутом уровне GCE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The Grade F is not shown on the Certificate.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка F в Сертификате не указывается.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Pass Grades at GCE Advanced Level</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Зачетные оценки на продвинутом уровне GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Points Awarded</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Присуждаемые баллы</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>A</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>A</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>D</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>D</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>E</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>E</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Subsidiary Pass (GCE O Level)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Вспомогательный зачет (уровень GCE O)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>•</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>•</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE SUBSIDIARY LEVEL GRADES</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОЦЕНКИ ВСПОМОГАТЕЛЬНОГО УРОВНЯ GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The following Grades are awarded to Candidates who obtain passes in the GCE Subsidiary Level subjects.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Следующие оценки присуждаются кандидатам, получившим зачеты по предметам вспомогательного уровня GCE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Grade One is the Highest Grade and Grade Six is the lowest Grade.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка Один является наивысшей, а оценка Шесть — наинизшей.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Grade O denotes that the Candidate did not obtain a pass at the Advanced level in the subject, but was awarded a Subsidiary pass in that subject.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка O означает, что кандидат не получил(а) зачет по предмету на продвинутом уровне, но получил(а) вспомогательный зачет по этому предмету.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE Subsidiary Grade</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка вспомогательного уровня GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE Ordinary Level Grade</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка обычного уровня GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ONE, TWO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОДИН, ДВА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Equivalent to a Pass at the GCE Ordinary Level standard</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Эквивалентно зачету по стандарту обычного уровня GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>THREE, FOUR</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ТРИ, ЧЕТЫРЕ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>FIVE, SIX</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПЯТЬ, ШЕСТЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EQUIVALENCE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЭКВИВАЛЕНТНОСТЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The GCE Advanced Level Standard is equivalent to the Advanced Level IGCSEand GCSE standard.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Стандарт продвинутого уровня GCE эквивалентен стандарту продвинутого уровня IGCSE и GCSE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>CONDITIONS OF ISSUE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>УСЛОВИЯ ВЫДАЧИ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The Certificate is issued without alteration.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Сертификат выдается без изменений.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Any alteration renders the Certificate invalid;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Любое изменение делает Сертификат недействительным;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The Certificate is not transferrable;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Сертификат не подлежит передаче;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>No Duplicate copies of this Certificate will be issued by the Zimbabwe School Examinations Council;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Дубликаты настоящего Сертификата Школьным экзаменационным советом Зимбабве не выдаются;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>A Candidate who losses or damages a Certificate may apply for a Certifying Statement of Results;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Кандидат, потерявший или повредивший Сертификат, может подать заявку на получение Удостоверяющей выписки о результатах;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The Zimbabwe School Examinations Council may recall or withdraw a Certificate from any Candidate;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Школьный экзаменационный совет Зимбабве может отозвать или аннулировать Сертификат любого Кандидата;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Results or Grades obtained from different Examination Sessions or years CANNOT be merged into one Certificate;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Результаты или Оценки, полученные на разных Экзаменационных Сессиях или в разные годы, НЕ МОГУТ быть объединены в одном Сертификате;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>All uncollected or unclaimed Certificates should be returned to the Zimbabwe School Examinations</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Все невостребованные или неполученные Сертификаты должны быть возвращены Экзаменационными Центрами в Школьный</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Council by Examination Centres at the end of TWO years from the date of issue.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>экзаменационный совет Зимбабве по истечении ДВУХ лет с даты выдачи.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The Zimbabwe School Examinations Council reserves the right to dispose any unclaimed Certificates 30 days after receiving these from any Examination Centre.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Школьный экзаменационный совет Зимбабве оставляет за собой право утилизировать любые невостребованные Сертификаты через 30 дней после их получения из любого Экзаменационного Центра.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>A1SP- 823493 -01/21</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>A1SP- 823493 -01/21</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>This is to certify that the candidate named below sat the Zimbabwe General Certificate of Education Examination at Ordinary Level and attained at least Grade E in the subject(s) named.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Настоящим удостоверяется, что нижеуказанный кандидат сдал(а) экзамен на получение Общего свидетельства Зимбабве об образовании обычного уровня и получил(а) как минимум оценку E по указанным предметам.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(b)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(b)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>COMBINED SCIENCE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>КОМБИНИРОВАННЫЕ НАУКИ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>MATHEMATICS</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>МАТЕМАТИКА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ENGLISH LANGUAGE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>АНГЛИЙСКИЙ ЯЗЫК</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SHONA LANGUAGE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ЯЗЫК ШОНА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GEOGRAPHY</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ГЕОГРАФИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PHYSICS</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ФИЗИКА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(c)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(c)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>HISTORY</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ИСТОРИЯ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>(a)</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>(a)</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>MUTARE GIRLS HIGH SCHOOL</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ВЫСШАЯ ШКОЛА ДЛЯ ДЕВОЧЕК МУТАРЕ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>PRINCIPLES OF ACCOUNTING</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОСНОВЫ БУХГАЛТЕРСКОГО УЧЕТА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>FOOD TECHNOLOGY AND DESIGN</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПИЩЕВЫЕ ТЕХНОЛОГИИ И ДИЗАЙН</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NUMBER OF SUBJECTS RECORDED :</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>КОЛИЧЕСТВО ЗАФИКСИРОВАННЫХ ПРЕДМЕТОВ:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>ELEVEN</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОДИННАДЦАТЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NUMBER OF SUBJECTS GRADED C OR BETTER :</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>КОЛИЧЕСТВО ПРЕДМЕТОВ С ОЦЕНКОЙ C ИЛИ ВЫШЕ:</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>O/22/0054622</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>O/22/0054622</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>O/GCE/ZW</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>O/GCE/ZW</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>To qualify for an Ordinary Level Certificate, a Candidate must pass at least ONE subject at GCE Ordinary Level with Grade C or better.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Для получения Сертификата обычного уровня кандидат должен сдать как минимум ОДИН предмет на уровне GCE Ordinary Level с оценкой C или выше.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE ORDINARY LEVEL GRADES</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ОЦЕНКИ ОБЫЧНОГО УРОВНЯ GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The following Grades are awarded to Candidates who obtain passes in the GCE Ordinary Level subjects.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Следующие оценки присуждаются кандидатам, получившим зачеты по предметам обычного уровня GCE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Grade U denotes that the Candidate has failed to attain a pass at the GCE Ordinary Level.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка U означает, что кандидат не смог(ла) получить зачет на обычном уровне GCE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The Grade U is not shown on the Certificate.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Оценка U в Сертификате не указывается.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>GCE</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Ordinary Level Numerical Grade</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Числовая оценка обычного уровня</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Ordinary Level Alpha Grade</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Буквенная оценка обычного уровня</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Award/Attainment</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Награда/Достижение</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>TWO</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДВА</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>GCE Ordinary level pass standard.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Стандарт зачета обычного уровня GCE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>FIVE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ПЯТЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SIX</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ШЕСТЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>SEVEN</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>СЕМЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Below the GCE Ordinary level pass standard.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Ниже стандарта зачета обычного уровня GCE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>EIGHT</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ВОСЕМЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>NINE</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>ДЕВЯТЬ</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Ungraded</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Без оценки</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>The GCE Ordinary Level Standard is equivalent to the Ordinary Level IGCSE, and GCSE standard.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Стандарт обычного уровня GCE эквивалентен стандарту обычного уровня IGCSE и GCSE.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>A Lost Certificate should be handed over to the Zimbabwe School Examinations Council;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Утерянный Сертификат должен быть передан Школьному экзаменационному совету Зимбабве;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>Results or Certificates obtained from different Examination Sessions or years CANNOT be merged into one Certificate;</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Результаты или Сертификаты, полученные на разных Экзаменационных Сессиях или в разные годы, НЕ МОГУТ быть объединены в одном Сертификате;</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>All uncollected or unclaimed Certificates should be returned by the Examination Centres to the Zimbabwe School Examinations Council at the end of TWO years from the date of issue.</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>Все невостребованные или неполученные Сертификаты должны быть возвращены Экзаменационными Центрами в Школьный экзаменационный совет Зимбабве по истечении ДВУХ лет с даты выдачи.</seg>
+  </tuv>
+</tu>
+<tu>
+  <tuv xml:lang="en-US">
+    <seg>A1SP-823493-01/21</seg>
+  </tuv>
+  <tuv xml:lang="ru-RU">
+    <seg>A1SP-823493-01/21</seg>
+  </tuv>
+</tu>
+</body>
+</tmx>

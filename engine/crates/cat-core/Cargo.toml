@@ -1,0 +1,11 @@
+[package]
+name = "cat-core"
+description = "Core bilingual content model: segments, tags, tokens, languages"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+unicode-normalization.workspace = true

@@ -1,0 +1,6 @@
+### Result
+"<html><head></head><body></body></html>"
+### Ran Playwright code
+```js
+await page.evaluate('() => (document.documentElement.outerHTML)');
+```

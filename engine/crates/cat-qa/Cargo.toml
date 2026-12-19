@@ -1,0 +1,10 @@
+[package]
+name = "cat-qa"
+version.workspace = true
+edition.workspace = true
+description = "QA checks for bilingual documents"
+
+[dependencies]
+cat-core = { path = "../cat-core" }
+cat-formats = { path = "../cat-formats" }
+serde = { version = "1", features = ["derive"] }

@@ -1,0 +1,8 @@
+# Self-contained build config: uses the portable MinGW-w64 toolchain stored on D:.
+# Plain `cargo build` now works without adding gcc to PATH.
+[env]
+CC_x86_64_pc_windows_gnu = "D:\\cat-rust\\tools\\mingw\\mingw64\\bin\\gcc.exe"
+AR_x86_64_pc_windows_gnu = "D:\\cat-rust\\tools\\mingw\\mingw64\\bin\\ar.exe"
+
+[target.x86_64-pc-windows-gnu]
+linker = "D:\\cat-rust\\tools\\mingw\\mingw64\\bin\\x86_64-w64-mingw32-gcc.exe"

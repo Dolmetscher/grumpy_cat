@@ -1,0 +1,31 @@
+[package]
+name = "cat-app"
+description = "Tauri shell for the CAT-Rust engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "cat_app_lib"
+# cdylib would export ~100k symbols and blow GNU ld's 65535 ordinal limit;
+# a desktop Tauri app only needs the rlib + bin.
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+cat-core = { path = "../../engine/crates/cat-core" }
+cat-tm = { path = "../../engine/crates/cat-tm" }
+cat-sdltm = { path = "../../engine/crates/cat-sdltm" }
+cat-formats = { path = "../../engine/crates/cat-formats" }
+cat-qa = { path = "../../engine/crates/cat-qa" }
+cat-mt = { path = "../../engine/crates/cat-mt" }
+rfd = "0.15"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+ureq = { version = "2", default-features = false, features = ["tls"] }
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[workspace]
+# standalone crate; part of the D:\cat-rust repo but its own build

@@ -1,0 +1,15 @@
+[package]
+name = "cat-sdltm"
+description = "Reader for native SDL Trados .sdltm translation memories (SQLite format)"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cat-tm = { path = "../cat-tm" }
+cat-core = { path = "../cat-core" }
+anyhow.workspace = true
+rusqlite.workspace = true
+
+[[bin]]
+name = "sdlinfo"
+path = "src/bin/sdlinfo.rs"

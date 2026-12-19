@@ -1,0 +1,20 @@
+[package]
+name = "cat-cli"
+description = "Command-line front-end for the CAT engine: import/export/search"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+cat-core = { path = "../cat-core" }
+cat-tm = { path = "../cat-tm" }
+cat-sdltm = { path = "../cat-sdltm" }
+cat-formats = { path = "../cat-formats" }
+cat-qa = { path = "../cat-qa" }
+anyhow.workspace = true
+
+[[bin]]
+name = "cattool"
+path = "src/main.rs"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
