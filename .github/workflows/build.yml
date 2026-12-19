@@ -113,6 +113,10 @@ jobs:
             choco install nsis -y --no-progress
           }
           New-Item -ItemType Directory -Force -Path dist | Out-Null
+          New-Item -ItemType Directory -Force -Path app\src-tauri\target\release, engine\target\release | Out-Null
+          $wv = Get-ChildItem "$env:USERPROFILE\.cargo\registry\src\*\webview2-com-sys-*\x64\WebView2Loader.dll" | Select-Object -First 1
+          Copy-Item $wv.FullName app\src-tauri\target\release\WebView2Loader.dll
+          Copy-Item engine\target\x86_64-pc-windows-msvc\release\cattool.exe engine\target\release\cattool.exe
           & "C:\Program Files (x86)\NSIS\makensis.exe" installer\installer.nsi
       - name: Collect
         run: |
